@@ -68,13 +68,7 @@ function quizReducer(state: QuizState, action: QuizAction): QuizState {
       const exercise = state.exercises[state.currentIndex]
       if (!exercise) return state
 
-      const result = checkAnswer(exercise, action.userAnswer)
-
-      // Apply hint penalty
-      if (state.hintUsed) {
-        result.points = Math.max(0, result.points - 2)
-        result.hintPenalty = true
-      }
+      const result = checkAnswer(exercise, action.userAnswer, state.hintUsed)
 
       const newResult: ExerciseResult = {
         exercise,
