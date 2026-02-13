@@ -1,4 +1,6 @@
 import type { ExerciseResult } from '../types/exercise'
+import SpeakButton from './SpeakButton'
+import { isKorean } from '../lib/textUtils'
 
 interface QuizSummaryProps {
   results: ExerciseResult[]
@@ -7,6 +9,7 @@ interface QuizSummaryProps {
   onRetryAll: () => void
   onRetryWrong: () => void
   onDashboard: () => void
+  language: 'catalan' | 'spanish'
 }
 
 export default function QuizSummary({
@@ -16,6 +19,7 @@ export default function QuizSummary({
   onRetryAll,
   onRetryWrong,
   onDashboard,
+  language,
 }: QuizSummaryProps) {
   const percentage = maxScore > 0 ? Math.round((totalScore / maxScore) * 100) : 0
 
@@ -122,9 +126,14 @@ export default function QuizSummary({
                   <p className="text-red-600 dark:text-red-400">
                     내 답: {item.userAnswer || '(미입력)'}
                   </p>
-                  <p className="text-green-700 dark:text-green-400">
-                    정답: {item.result.correctAnswer}
-                  </p>
+                  <div className="flex items-center gap-2">
+                    <p className="text-green-700 dark:text-green-400">
+                      정답: {item.result.correctAnswer}
+                    </p>
+                    {!isKorean(item.result.correctAnswer) && (
+                      <SpeakButton text={item.result.correctAnswer} language={language} size="sm" />
+                    )}
+                  </div>
                 </div>
               ))}
             </div>

@@ -1,6 +1,8 @@
 import { useRef, useEffect, useState } from 'react'
 import type { NormalizedExercise } from '../types/exercise'
 import SpecialCharPalette from './SpecialCharPalette'
+import SpeakButton from './SpeakButton'
+import { isKorean } from '../lib/textUtils'
 
 interface FillBlankExerciseProps {
   exercise: NormalizedExercise
@@ -8,6 +10,7 @@ interface FillBlankExerciseProps {
   onHint: () => void
   hintUsed: boolean
   phase: 'answering' | 'feedback' | 'summary'
+  language: 'catalan' | 'spanish'
 }
 
 /** Replace blank markers in a sentence with a styled span. */
@@ -35,6 +38,7 @@ export default function FillBlankExercise({
   onHint,
   hintUsed,
   phase,
+  language,
 }: FillBlankExerciseProps) {
   const inputRef = useRef<HTMLInputElement>(null)
   const [value, setValue] = useState('')
@@ -75,9 +79,17 @@ export default function FillBlankExercise({
       )}
 
       {/* Sentence with blank */}
-      <p className="text-lg text-slate-800 dark:text-slate-200 leading-loose text-center p-4 bg-slate-50 dark:bg-slate-700/50 rounded-lg mb-4">
-        {renderSentenceWithBlank(sentence)}
-      </p>
+      <div className="flex items-center justify-center gap-2 p-4 bg-slate-50 dark:bg-slate-700/50 rounded-lg mb-4">
+        <p className="text-lg text-slate-800 dark:text-slate-200 leading-loose text-center">
+          {renderSentenceWithBlank(sentence)}
+        </p>
+        {!isKorean(sentence) && (
+          <SpeakButton
+            text={sentence.replace(/(_{2,}|___+|\[\.\.\.\]|\(\.\.\.\))/g, String(exercise.answer))}
+            language={language}
+          />
+        )}
+      </div>
 
       {/* Special character palette */}
       <SpecialCharPalette inputRef={inputRef} />

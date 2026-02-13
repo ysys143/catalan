@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import type { NormalizedExercise, CheckResult } from '../types/exercise'
-import { normalizeAnswer } from '../lib/textUtils'
+import { normalizeAnswer, isKorean } from '../lib/textUtils'
+import SpeakButton from './SpeakButton'
 
 interface MultipleChoiceExerciseProps {
   exercise: NormalizedExercise
@@ -9,6 +10,7 @@ interface MultipleChoiceExerciseProps {
   hintUsed: boolean
   phase: 'answering' | 'feedback' | 'summary'
   lastResult: CheckResult | null
+  language: 'catalan' | 'spanish'
 }
 
 export default function MultipleChoiceExercise({
@@ -18,6 +20,7 @@ export default function MultipleChoiceExercise({
   hintUsed,
   phase,
   lastResult,
+  language,
 }: MultipleChoiceExerciseProps) {
   const options = exercise.options ?? []
   const disabled = phase === 'feedback'
@@ -59,9 +62,14 @@ export default function MultipleChoiceExercise({
       </p>
 
       {/* Prompt */}
-      <p className="text-xl font-bold text-slate-900 dark:text-slate-100 mb-2 leading-relaxed">
-        {exercise.prompt}
-      </p>
+      <div className="flex items-center gap-2 mb-2">
+        <p className="text-xl font-bold text-slate-900 dark:text-slate-100 leading-relaxed">
+          {exercise.prompt}
+        </p>
+        {!isKorean(exercise.prompt) && (
+          <SpeakButton text={exercise.prompt} language={language} />
+        )}
+      </div>
 
       {/* Context */}
       {exercise.context && (
@@ -86,6 +94,9 @@ export default function MultipleChoiceExercise({
             <span className="font-medium text-slate-900 dark:text-slate-100">
               {opt}
             </span>
+            {!isKorean(opt) && (
+              <SpeakButton text={opt} language={language} size="sm" />
+            )}
           </button>
         ))}
       </div>

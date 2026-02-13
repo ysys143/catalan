@@ -1,6 +1,8 @@
 import { useRef, useEffect, useState } from 'react'
 import type { NormalizedExercise } from '../types/exercise'
 import SpecialCharPalette from './SpecialCharPalette'
+import SpeakButton from './SpeakButton'
+import { isKorean } from '../lib/textUtils'
 
 interface TranslationExerciseProps {
   exercise: NormalizedExercise
@@ -8,6 +10,7 @@ interface TranslationExerciseProps {
   onHint: () => void
   hintUsed: boolean
   phase: 'answering' | 'feedback' | 'summary'
+  language: 'catalan' | 'spanish'
 }
 
 export default function TranslationExercise({
@@ -16,6 +19,7 @@ export default function TranslationExercise({
   onHint,
   hintUsed,
   phase,
+  language,
 }: TranslationExerciseProps) {
   const inputRef = useRef<HTMLInputElement>(null)
   const [value, setValue] = useState('')
@@ -47,9 +51,14 @@ export default function TranslationExercise({
       </p>
 
       {/* Prompt */}
-      <p className="text-xl font-bold text-slate-900 dark:text-slate-100 mb-2 leading-relaxed">
-        {exercise.prompt}
-      </p>
+      <div className="flex items-center gap-2 mb-2">
+        <p className="text-xl font-bold text-slate-900 dark:text-slate-100 leading-relaxed">
+          {exercise.prompt}
+        </p>
+        {!isKorean(exercise.prompt) && (
+          <SpeakButton text={exercise.prompt} language={language} />
+        )}
+      </div>
 
       {/* Context */}
       {exercise.context && (

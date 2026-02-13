@@ -1,13 +1,28 @@
+import { useEffect, useRef } from 'react'
 import type { CheckResult } from '../types/exercise'
+import SpeakButton from './SpeakButton'
+import { isKorean } from '../lib/textUtils'
+import { useTts } from '../hooks/useTts'
 
 interface FeedbackCardProps {
   result: CheckResult
   isLast: boolean
   onNext: () => void
+  language: 'catalan' | 'spanish'
 }
 
-export default function FeedbackCard({ result, isLast, onNext }: FeedbackCardProps) {
+export default function FeedbackCard({ result, isLast, onNext, language }: FeedbackCardProps) {
   const { correct, partial, points, maxPoints, message, correctAnswer, hintPenalty } = result
+  const { speak, settings } = useTts()
+  const autoPlayedRef = useRef(false)
+
+  useEffect(() => {
+    if (settings.autoPlay && correctAnswer && !isKorean(correctAnswer) && !autoPlayedRef.current) {
+      autoPlayedRef.current = true
+      speak(correctAnswer, language)
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [correctAnswer, language])
 
   // Determine style variant
   let wrapperClass: string
@@ -58,9 +73,14 @@ export default function FeedbackCard({ result, isLast, onNext }: FeedbackCardPro
 
       {/* Correct answer (shown when wrong) */}
       {!correct && (
-        <p className="text-center text-sm text-slate-700 dark:text-slate-300 mb-3">
-          정답: <strong className="font-bold">{correctAnswer}</strong>
-        </p>
+        <div className="flex items-center justify-center gap-2 mb-3">
+          <p className="text-sm text-slate-700 dark:text-slate-300">
+            정답: <strong className="font-bold">{correctAnswer}</strong>
+          </p>
+          {!isKorean(correctAnswer) && (
+            <SpeakButton text={correctAnswer} language={language} size="md" />
+          )}
+        </div>
       )}
 
       {/* Next button */}

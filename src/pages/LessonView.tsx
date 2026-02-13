@@ -40,7 +40,7 @@ export default function LessonView() {
       </header>
 
       {/* Rendered markdown content */}
-      <LessonContent html={html} />
+      <LessonContent html={html} language={lesson.language} />
 
       {/* Bottom quiz action */}
       {lesson.exercisePath && (

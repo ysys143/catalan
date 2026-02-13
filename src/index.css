@@ -46,3 +46,31 @@
 .lesson-content strong { @apply font-bold; }
 .lesson-content em { @apply italic; }
 .lesson-content hr { @apply my-6 border-slate-200 dark:border-slate-700; }
+
+/* TTS inline buttons for lesson content */
+.tts-inline-btn {
+  @apply inline-flex items-center justify-center
+    w-6 h-6 ml-1 rounded-full
+    text-slate-400 dark:text-slate-500
+    hover:text-catalan dark:hover:text-catalan
+    hover:bg-catalan/10 dark:hover:bg-catalan/20
+    transition-all duration-150 cursor-pointer;
+  border: none;
+  background: transparent;
+  padding: 0;
+  vertical-align: middle;
+}
+
+.tts-inline-btn:focus {
+  @apply outline-none ring-2 ring-catalan/30;
+}
+
+.tts-inline-btn svg {
+  width: 14px;
+  height: 14px;
+}
+
+.tts-inline-btn--disabled {
+  @apply text-slate-300 dark:text-slate-600 cursor-default;
+  pointer-events: none;
+}

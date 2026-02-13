@@ -10,4 +10,13 @@ export default defineConfig({
     cssCodeSplit: false,
   },
   assetsInclude: ['**/*.md'],
+  server: {
+    proxy: {
+      '/api/tts': {
+        target: 'http://localhost:5001',
+        changeOrigin: true,
+        rewrite: (path) => path.replace(/^\/api\/tts/, ''),
+      },
+    },
+  },
 })

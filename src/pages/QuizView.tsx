@@ -18,6 +18,7 @@ export default function QuizView() {
   const completionRecorded = useRef(false)
 
   const lessonMeta = lessonId ? getLessonMeta(lessonId) : undefined
+  const language = lessonMeta?.language ?? 'catalan'
 
   const exercises = useMemo(() => {
     if (!lessonMeta) return []
@@ -120,6 +121,7 @@ export default function QuizView() {
         onRetryAll={retryAll}
         onRetryWrong={retryWrong}
         onDashboard={() => navigate('/')}
+        language={language}
       />
     )
   }
@@ -139,6 +141,7 @@ export default function QuizView() {
             onHint={useHint}
             hintUsed={state.hintUsed}
             phase={state.phase}
+            language={language}
           />
         )
       case 'multiple-choice':
@@ -150,6 +153,7 @@ export default function QuizView() {
             hintUsed={state.hintUsed}
             phase={state.phase}
             lastResult={state.lastResult}
+            language={language}
           />
         )
       case 'fill-blank':
@@ -160,6 +164,7 @@ export default function QuizView() {
             onHint={useHint}
             hintUsed={state.hintUsed}
             phase={state.phase}
+            language={language}
           />
         )
       default:
@@ -204,6 +209,7 @@ export default function QuizView() {
           result={state.lastResult}
           isLast={isLast}
           onNext={nextExercise}
+          language={language}
         />
       )}
     </div>
