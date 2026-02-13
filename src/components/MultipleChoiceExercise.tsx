@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import type { NormalizedExercise, CheckResult } from '../types/exercise'
 import { normalizeAnswer } from '../lib/textUtils'
 
@@ -20,26 +21,16 @@ export default function MultipleChoiceExercise({
 }: MultipleChoiceExerciseProps) {
   const options = exercise.options ?? []
   const disabled = phase === 'feedback'
+  const [selectedIdx, setSelectedIdx] = useState<number | null>(null)
 
-  // Resolve correct answer text for highlighting
-  let correctAnswerText = ''
-  if (disabled && lastResult) {
-    correctAnswerText = lastResult.correctAnswer
+  const correctAnswerText = lastResult?.correctAnswer ?? ''
+
+  const handleClick = (opt: string, idx: number) => {
+    if (disabled) return
+    setSelectedIdx(idx)
+    onSubmit(opt)
   }
 
-  // Track which option user selected (stored in lastResult.correctAnswer context)
-  // We match by finding which option was submitted
-  const selectedOption = lastResult
-    ? options.find((opt) => {
-        // The user's answer was the option text they clicked
-        // We need to check which result was submitted
-        // During feedback, lastResult exists - we reconstruct by checking
-        return false // We'll use a different approach
-      })
-    : null
-
-  // We don't have userAnswer in props, but we can infer from results
-  // Better: track local state of which was clicked
   const getOptionClass = (opt: string, idx: number) => {
     const base =
       'w-full text-left p-4 rounded-lg border transition flex items-center gap-3'
@@ -48,22 +39,15 @@ export default function MultipleChoiceExercise({
       return `${base} border-slate-200 dark:border-slate-600 hover:bg-slate-50 dark:hover:bg-slate-700 cursor-pointer`
     }
 
-    // During feedback, highlight correct/incorrect
     const isCorrect = normalizeAnswer(opt) === normalizeAnswer(correctAnswerText)
+    const isSelected = idx === selectedIdx
 
     if (isCorrect) {
       return `${base} border-green-500 bg-green-50 dark:bg-green-500/15`
     }
-
-    // If incorrect and this was NOT the correct one, check if it might have been the user's pick
-    // The lastResult message tells us if it was wrong, so any non-correct option that was selected
-    // We infer user selected option from the fact that it's the wrong one and lastResult says incorrect
-    if (!lastResult?.correct && !isCorrect) {
-      // We don't know exactly which option the user picked from props alone
-      // The option will just be dimmed
-      return `${base} border-slate-200 dark:border-slate-600 opacity-60`
+    if (isSelected && !isCorrect) {
+      return `${base} border-red-500 bg-red-50 dark:bg-red-500/15`
     }
-
     return `${base} border-slate-200 dark:border-slate-600 opacity-60`
   }
 
@@ -93,7 +77,7 @@ export default function MultipleChoiceExercise({
             key={idx}
             type="button"
             disabled={disabled}
-            onClick={() => onSubmit(opt)}
+            onClick={() => handleClick(opt, idx)}
             className={getOptionClass(opt, idx)}
           >
             <span className="w-8 h-8 flex items-center justify-center rounded bg-slate-100 dark:bg-slate-600 text-sm font-bold text-slate-500 dark:text-slate-300 flex-shrink-0">
