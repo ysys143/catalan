@@ -6,6 +6,8 @@ export default defineConfig({
   base: './',
   build: {
     outDir: 'dist',
+    modulePreload: false,
+    cssCodeSplit: false,
   },
   assetsInclude: ['**/*.md'],
 })
