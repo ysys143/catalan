@@ -3,6 +3,7 @@ import { ProgressProvider } from './context/ProgressContext'
 import AppHeader from './components/AppHeader'
 import Dashboard from './pages/Dashboard'
 import LessonView from './pages/LessonView'
+import QuizView from './pages/QuizView'
 
 export default function App() {
   return (
@@ -13,14 +14,7 @@ export default function App() {
           <Routes>
             <Route path="/" element={<Dashboard />} />
             <Route path="/lesson/:lessonId" element={<LessonView />} />
-            <Route
-              path="/quiz/:lessonId"
-              element={
-                <div className="text-center py-20 text-slate-400 animate-fade-in">
-                  퀴즈 페이지 준비 중...
-                </div>
-              }
-            />
+            <Route path="/quiz/:lessonId" element={<QuizView />} />
           </Routes>
         </main>
       </div>
