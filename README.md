@@ -1,6 +1,14 @@
 # 바르셀로나 여행 언어 교재
 
-카탈루냐어 & 스페인어 학습 앱 — 한국어 UI, React + Tailwind CSS.
+바르셀로나 여행을 위한 카탈루냐어/스페인어 학습 앱입니다. 문법 기초부터 공항, 숙소, 식당 등 실전 여행 회화까지 20개 레슨과 268개 연습문제를 제공하며, Piper TTS를 통한 원어민 발음 듣기, 퍼지 채점 시스템, 특수문자 팔레트 등 언어 학습에 필요한 기능을 갖추고 있습니다.
+
+![대시보드](docs/screenshots/dashboard.png)
+
+## 스크린샷
+
+| 레슨 (어휘 + TTS) | 퀴즈 |
+|:---:|:---:|
+| ![레슨](docs/screenshots/lesson-vocab.png) | ![퀴즈](docs/screenshots/quiz.png) |
 
 ## 기능
 
