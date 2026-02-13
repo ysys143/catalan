@@ -3,6 +3,7 @@ import type { ReactNode } from 'react'
 interface CategorySectionProps {
   title: string
   icon: string
+  description?: string
   children: ReactNode
 }
 
@@ -26,15 +27,18 @@ function CategoryIcon({ icon }: { icon: string }) {
   return null
 }
 
-export default function CategorySection({ title, icon, children }: CategorySectionProps) {
+export default function CategorySection({ title, icon, description, children }: CategorySectionProps) {
   return (
-    <section className="mb-8">
-      <h2 className="flex items-center gap-2 text-lg font-bold mb-4 pb-2 border-b-2 border-slate-100 dark:border-slate-800">
+    <section className="mt-10 mb-8">
+      <h2 className="flex items-center gap-2 text-xl font-bold mb-2">
         <span className="flex items-center text-slate-500 dark:text-slate-400" aria-hidden="true">
           <CategoryIcon icon={icon} />
         </span>
         {title}
       </h2>
+      {description && (
+        <p className="text-sm text-slate-400 dark:text-slate-500 mb-4">{description}</p>
+      )}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
         {children}
       </div>

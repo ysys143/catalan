@@ -14,7 +14,7 @@ const tabs: { value: FilterValue; label: string }[] = [
 export default function FilterTabs({ active, onChange }: FilterTabsProps) {
   return (
     <nav
-      className="flex gap-2 p-1 mb-8 bg-slate-100 dark:bg-slate-800 rounded-full w-fit"
+      className="flex gap-2 p-1 mb-8 bg-slate-100 dark:bg-slate-800 rounded-full w-fit mt-2 mb-2"
       role="tablist"
       aria-label="언어 필터"
     >
@@ -26,10 +26,10 @@ export default function FilterTabs({ active, onChange }: FilterTabsProps) {
             role="tab"
             aria-selected={isActive}
             onClick={() => onChange(tab.value)}
-            className={`px-6 py-2 text-sm font-medium rounded-full whitespace-nowrap transition-all ${
+            className={`px-4 py-1.5 text-sm font-medium rounded-full whitespace-nowrap transition-all ${
               isActive
-                ? 'bg-white dark:bg-slate-700 text-slate-900 dark:text-slate-100 shadow-sm'
-                : 'text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-300'
+                ? 'bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900'
+                : 'text-slate-500 hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-300'
             }`}
           >
             {tab.label}

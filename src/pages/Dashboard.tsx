@@ -23,28 +23,37 @@ export default function Dashboard() {
 
       <FilterTabs active={filter} onChange={setFilter} />
 
-      {categories.map((cat) => {
-        const filteredLessons = cat.lessons.filter(
-          (l) => filter === 'all' || l.language === filter,
-        )
+      <div className="mt-6">
+        {categories.map((cat) => {
+          const filteredLessons = cat.lessons.filter(
+            (l) => filter === 'all' || l.language === filter,
+          )
 
-        if (filteredLessons.length === 0) return null
+          if (filteredLessons.length === 0) return null
 
-        return (
-          <CategorySection key={cat.id} title={cat.title} icon={cat.icon}>
-            {filteredLessons.map((lesson) => {
-              const progress = getLessonProgress(lesson.id)
-              return (
-                <LessonCard
-                  key={lesson.id}
-                  lesson={{ ...lesson, category: cat.id, categoryTitle: cat.title, categoryIcon: cat.icon }}
-                  progress={progress}
-                />
-              )
-            })}
-          </CategorySection>
-        )
-      })}
+          let description: string | undefined
+          if (cat.id.includes('grammar')) {
+            description = '카탈루냐어와 스페인어의 기본 문법을 배웁니다'
+          } else if (cat.id.includes('travel')) {
+            description = '바르셀로나 여행에서 바로 쓸 수 있는 실전 회화를 연습합니다'
+          }
+
+          return (
+            <CategorySection key={cat.id} title={cat.title} icon={cat.icon} description={description}>
+              {filteredLessons.map((lesson) => {
+                const progress = getLessonProgress(lesson.id)
+                return (
+                  <LessonCard
+                    key={lesson.id}
+                    lesson={{ ...lesson, category: cat.id, categoryTitle: cat.title, categoryIcon: cat.icon }}
+                    progress={progress}
+                  />
+                )
+              })}
+            </CategorySection>
+          )
+        })}
+      </div>
 
       {/* Footer */}
       <footer className="mt-8 pt-8 border-t border-slate-100 dark:border-slate-800 text-center">
