@@ -13,7 +13,7 @@ export default function QuizProgress({
   const pct = total > 0 ? Math.round((currentIndex / total) * 100) : 0
 
   return (
-    <div className="mb-6">
+    <div className="mb-4">
       {/* Progress bar */}
       <div className="h-2 bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden mb-3">
         <div

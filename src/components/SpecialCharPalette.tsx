@@ -37,7 +37,7 @@ export default function SpecialCharPalette({ inputRef }: SpecialCharPaletteProps
         <button
           key={char}
           type="button"
-          className="min-w-[40px] h-10 rounded border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700 hover:border-catalan active:scale-95 transition text-sm font-medium select-none"
+          className="min-w-[36px] h-9 rounded border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700 hover:border-catalan active:scale-95 transition text-sm font-medium select-none"
           onClick={() => handleClick(char)}
         >
           {char}

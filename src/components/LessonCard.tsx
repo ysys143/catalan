@@ -27,7 +27,7 @@ export default function LessonCard({ lesson, progress }: LessonCardProps) {
   const bestScore = progress?.bestScore ?? 0
 
   return (
-    <div className="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all p-5 flex flex-col">
+    <div className="bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all p-4 flex flex-col">
       {/* Header: language badge + status */}
       <div className="flex items-center justify-between mb-2">
         <Badge language={lesson.language} />
@@ -36,12 +36,12 @@ export default function LessonCard({ lesson, progress }: LessonCardProps) {
 
       {/* Title & subtitle */}
       <h3 className="font-semibold text-base mb-1 leading-snug">{lesson.title}</h3>
-      <p className="text-sm text-slate-500 dark:text-slate-400 mb-4 line-clamp-2">
+      <p className="text-sm text-slate-500 dark:text-slate-400 mb-3 line-clamp-2">
         {lesson.subtitle}
       </p>
 
       {/* Best score */}
-      <div className="flex items-center justify-between text-xs mb-4 mt-auto">
+      <div className="flex items-center justify-between text-xs mb-3 mt-auto">
         <span className="text-slate-400 dark:text-slate-500">최고 점수</span>
         <span className="font-semibold text-slate-500 dark:text-slate-400">
           {bestScore > 0 ? bestScore : '-'}

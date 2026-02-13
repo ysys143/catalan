@@ -61,7 +61,7 @@ export default function FillBlankExercise({
   const sentence = exercise.sentence || exercise.prompt || ''
 
   return (
-    <div className="bg-white dark:bg-slate-800 rounded-xl p-6 shadow-sm">
+    <div className="bg-white dark:bg-slate-800 rounded-xl p-5 shadow-sm">
       {/* Type label */}
       <p className="text-sm font-medium text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-3">
         빈칸 채우기

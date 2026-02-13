@@ -28,8 +28,8 @@ function CategoryIcon({ icon }: { icon: string }) {
 
 export default function CategorySection({ title, icon, children }: CategorySectionProps) {
   return (
-    <section className="mb-12">
-      <h2 className="flex items-center gap-2 text-lg font-bold mb-6 pb-2 border-b-2 border-slate-100 dark:border-slate-800">
+    <section className="mb-8">
+      <h2 className="flex items-center gap-2 text-lg font-bold mb-4 pb-2 border-b-2 border-slate-100 dark:border-slate-800">
         <span className="flex items-center text-slate-500 dark:text-slate-400" aria-hidden="true">
           <CategoryIcon icon={icon} />
         </span>

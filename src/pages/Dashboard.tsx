@@ -47,7 +47,7 @@ export default function Dashboard() {
       })}
 
       {/* Footer */}
-      <footer className="mt-12 pt-8 border-t border-slate-100 dark:border-slate-800 text-center">
+      <footer className="mt-8 pt-8 border-t border-slate-100 dark:border-slate-800 text-center">
         <p className="text-sm text-slate-500 dark:text-slate-400 max-w-md mx-auto mb-2 leading-relaxed">
           레슨을 선택하여 학습을 시작하세요. 각 레슨에는 어휘, 문법 설명, 그리고 연습 문제가 포함되어 있습니다.
         </p>
