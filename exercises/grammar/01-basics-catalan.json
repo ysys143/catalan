@@ -1,0 +1,145 @@
+{
+  "lessonId": "basics-catalan",
+  "language": "catalan",
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "translation",
+      "question": "안녕하세요",
+      "answer": "Hola",
+      "alternatives": ["Bon dia"],
+      "hint": "가장 기본적인 카탈루냐어 인사입니다",
+      "points": 5
+    },
+    {
+      "id": "ex2",
+      "type": "translation",
+      "question": "감사합니다",
+      "answer": "Gracies",
+      "alternatives": ["Moltes gracies"],
+      "hint": "스페인어 Gracias와 비슷하지만 철자가 다릅니다",
+      "points": 5
+    },
+    {
+      "id": "ex3",
+      "type": "translation",
+      "question": "실례합니다",
+      "answer": "Perdoni",
+      "alternatives": [],
+      "hint": "격식체 표현입니다 (voste 형태)",
+      "points": 5
+    },
+    {
+      "id": "ex4",
+      "type": "translation",
+      "question": "네",
+      "answer": "Si",
+      "alternatives": [],
+      "hint": "스페인어와 같은 단어입니다",
+      "points": 5
+    },
+    {
+      "id": "ex5",
+      "type": "translation",
+      "question": "부탁합니다",
+      "answer": "Si us plau",
+      "alternatives": [],
+      "hint": "카탈루냐어 고유의 정중한 표현입니다. 세 단어로 이루어져 있어요",
+      "points": 10
+    },
+    {
+      "id": "ex6",
+      "type": "translation",
+      "question": "좋은 아침이에요",
+      "answer": "Bon dia",
+      "alternatives": [],
+      "hint": "'좋은(Bon) 날(dia)'이라는 뜻입니다",
+      "points": 5
+    },
+    {
+      "id": "ex7",
+      "type": "translation",
+      "question": "이해하지 못합니다",
+      "answer": "No ho entenc",
+      "alternatives": [],
+      "hint": "No(아니) + ho(그것을) + entenc(이해하다, 1인칭)",
+      "points": 10
+    },
+    {
+      "id": "ex8",
+      "type": "multiple-choice",
+      "question": "카탈루냐어로 숫자 '5'는 무엇인가요?",
+      "options": ["quatre", "cinc", "sis", "set"],
+      "answer": 1,
+      "hint": "발음이 '싱'에 가깝습니다",
+      "points": 5
+    },
+    {
+      "id": "ex9",
+      "type": "multiple-choice",
+      "question": "카탈루냐어로 '천만에요'는 무엇인가요?",
+      "options": ["Gracies", "Si us plau", "De res", "Perdoni"],
+      "answer": 2,
+      "hint": "'아무것도 아닌(res)'이라는 단어가 들어갑니다",
+      "points": 5
+    },
+    {
+      "id": "ex10",
+      "type": "multiple-choice",
+      "question": "'Bona nit'는 무슨 뜻인가요?",
+      "options": ["좋은 아침이에요", "좋은 오후예요", "좋은 밤이에요", "안녕히 가세요"],
+      "answer": 2,
+      "hint": "nit = 밤",
+      "points": 5
+    },
+    {
+      "id": "ex11",
+      "type": "fill-blank",
+      "question": "빈칸에 알맞은 카탈루냐어를 넣으세요: 좋은 오후예요",
+      "context": "Bona ___",
+      "answer": "tarda",
+      "alternatives": [],
+      "hint": "오후를 뜻하는 카탈루냐어 단어입니다",
+      "points": 5
+    },
+    {
+      "id": "ex12",
+      "type": "fill-blank",
+      "question": "빈칸에 알맞은 숫자를 카탈루냐어로 넣으세요: 10",
+      "context": "___",
+      "answer": "deu",
+      "alternatives": [],
+      "hint": "발음이 '데우'입니다",
+      "points": 5
+    },
+    {
+      "id": "ex13",
+      "type": "translation",
+      "question": "안녕히 가세요",
+      "answer": "Adeu",
+      "alternatives": [],
+      "hint": "스페인어 Adios와 비슷합니다",
+      "points": 5
+    },
+    {
+      "id": "ex14",
+      "type": "multiple-choice",
+      "question": "카탈루냐어로 숫자 '12'는 무엇인가요?",
+      "options": ["onze", "dotze", "tretze", "catorze"],
+      "answer": 1,
+      "hint": "발음이 '도저'입니다",
+      "points": 5
+    },
+    {
+      "id": "ex15",
+      "type": "translation",
+      "question": "저는 한국 사람이에요 (남성)",
+      "answer": "Soc corea",
+      "alternatives": ["Soc de Corea"],
+      "hint": "Soc = 나는 ~이다",
+      "points": 10
+    }
+  ],
+  "passingScore": 60,
+  "totalPoints": 90
+}

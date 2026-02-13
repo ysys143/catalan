@@ -1,0 +1,190 @@
+{
+  "lessonId": "travel-07-emergency-catalan",
+  "title": "긴급상황 - Emergències (카탈루냐어)",
+  "totalPoints": 124,
+  "passingScore": 74,
+  "exercises": [
+    {
+      "id": "t07c-01",
+      "type": "translation",
+      "direction": "ko-to-cat",
+      "prompt": "도와주세요!",
+      "answer": "Ajuda!",
+      "alternatives": [
+        "Ajuda!",
+        "Ajuda",
+        "Socors!",
+        "Socors"
+      ],
+      "hint": "'도움' = ajuda, 또는 '구조' = socors",
+      "points": 10
+    },
+    {
+      "id": "t07c-02",
+      "type": "translation",
+      "direction": "ko-to-cat",
+      "prompt": "병원에 가야 해요",
+      "answer": "Necessito anar a l'hospital",
+      "alternatives": [
+        "Necessito anar a l'hospital",
+        "Necessito anar a l'hospital.",
+        "He d'anar a l'hospital"
+      ],
+      "hint": "'필요하다' = necessito, '가다' = anar, '병원' = hospital",
+      "points": 10
+    },
+    {
+      "id": "t07c-03",
+      "type": "translation",
+      "direction": "ko-to-cat",
+      "prompt": "약국이 어디에 있나요?",
+      "answer": "On hi ha una farmàcia?",
+      "alternatives": [
+        "On hi ha una farmàcia?",
+        "On hi ha una farmàcia",
+        "On és la farmàcia?"
+      ],
+      "hint": "'어디에 있다' = on hi ha, '약국' = farmàcia",
+      "points": 10
+    },
+    {
+      "id": "t07c-04",
+      "type": "translation",
+      "direction": "ko-to-cat",
+      "prompt": "여권을 잃어버렸어요",
+      "answer": "He perdut el passaport",
+      "alternatives": [
+        "He perdut el passaport",
+        "He perdut el passaport."
+      ],
+      "hint": "'잃어버렸다' = he perdut, '여권' = passaport",
+      "points": 10
+    },
+    {
+      "id": "t07c-05",
+      "type": "translation",
+      "direction": "ko-to-cat",
+      "prompt": "지갑을 도난당했어요",
+      "answer": "M'han robat la cartera",
+      "alternatives": [
+        "M'han robat la cartera",
+        "M'han robat la cartera."
+      ],
+      "hint": "'도난당했다' = m'han robat, '지갑' = cartera",
+      "points": 10
+    },
+    {
+      "id": "t07c-06",
+      "type": "translation",
+      "direction": "ko-to-cat",
+      "prompt": "경찰을 불러주세요",
+      "answer": "Truqueu la policia, si us plau",
+      "alternatives": [
+        "Truqueu la policia, si us plau",
+        "Truqueu la policia si us plau",
+        "Truqueu la policia, si us plau."
+      ],
+      "hint": "'전화하다/부르다' = truqueu (복수 명령형), '경찰' = policia",
+      "points": 10
+    },
+    {
+      "id": "t07c-07",
+      "type": "translation",
+      "direction": "ko-to-cat",
+      "prompt": "한국 대사관에 연락하고 싶어요",
+      "answer": "Voldria contactar amb l'ambaixada de Corea",
+      "alternatives": [
+        "Voldria contactar amb l'ambaixada de Corea",
+        "Voldria contactar amb l'ambaixada de Corea."
+      ],
+      "hint": "'~하고 싶다' = voldria, '연락하다' = contactar, '대사관' = ambaixada",
+      "points": 10
+    },
+    {
+      "id": "t07c-08",
+      "type": "multiple-choice",
+      "prompt": "바르셀로나에서 일반 긴급전화 번호는 무엇인가요?",
+      "options": ["091", "092", "112", "061"],
+      "answer": 2,
+      "explanation": "112는 유럽 공통 긴급전화 번호로, 경찰, 소방, 구급 통합 서비스입니다.",
+      "points": 5
+    },
+    {
+      "id": "t07c-09",
+      "type": "multiple-choice",
+      "prompt": "'farmàcia'의 뜻은 무엇인가요?",
+      "options": ["병원", "약국", "경찰서", "대사관"],
+      "answer": 1,
+      "explanation": "farmàcia(파르마시아)는 '약국'을 뜻합니다. 병원은 hospital, 경찰서는 comissaria, 대사관은 ambaixada입니다.",
+      "points": 5
+    },
+    {
+      "id": "t07c-10",
+      "type": "multiple-choice",
+      "prompt": "'Em fa mal el cap'의 뜻은 무엇인가요?",
+      "options": [
+        "배가 아파요",
+        "머리가 아파요",
+        "팔이 아파요",
+        "열이 있어요"
+      ],
+      "answer": 1,
+      "explanation": "'Em fa mal'은 '아프다', 'el cap'은 '머리'를 뜻합니다. '머리가 아파요'가 정답입니다.",
+      "points": 5
+    },
+    {
+      "id": "t07c-11",
+      "type": "fill-blank",
+      "prompt": "___ perdut el passaport. (여권을 잃어버렸어요.)",
+      "answer": "He",
+      "alternatives": ["He", "he"],
+      "explanation": "'He perdut'는 현재완료형으로 '잃어버렸다'를 뜻합니다. He는 haver 동사의 1인칭 형태입니다.",
+      "points": 8
+    },
+    {
+      "id": "t07c-12",
+      "type": "fill-blank",
+      "prompt": "Em fa ___ aquí. (여기가 아파요.)",
+      "answer": "mal",
+      "alternatives": ["mal"],
+      "explanation": "'Em fa mal'은 '나에게 아프다'를 뜻하는 표현으로, mal은 '나쁜/아픈'을 의미합니다.",
+      "points": 8
+    },
+    {
+      "id": "t07c-13",
+      "type": "translation",
+      "direction": "ko-to-cat",
+      "prompt": "열이 있어요",
+      "answer": "Tinc febre",
+      "alternatives": [
+        "Tinc febre",
+        "Tinc febre."
+      ],
+      "hint": "'가지고 있다' = tinc, '열' = febre",
+      "points": 10
+    },
+    {
+      "id": "t07c-14",
+      "type": "multiple-choice",
+      "prompt": "'Necessito anar a l'hospital'의 뜻은 무엇인가요?",
+      "options": [
+        "병원이 어디에 있나요?",
+        "병원에 가야 해요",
+        "병원에서 왔어요",
+        "병원을 찾고 있어요"
+      ],
+      "answer": 1,
+      "explanation": "necessito = 필요하다, anar = 가다, l'hospital = 병원. '병원에 가야 해요'가 정답입니다.",
+      "points": 5
+    },
+    {
+      "id": "t07c-15",
+      "type": "fill-blank",
+      "prompt": "M'han ___ la cartera. (지갑을 도난당했어요.)",
+      "answer": "robat",
+      "alternatives": ["robat"],
+      "explanation": "robat은 동사 robar(훔치다)의 과거분사입니다. 'M'han robat'은 '나에게서 훔쳤다/도난당했다'를 뜻합니다.",
+      "points": 8
+    }
+  ]
+}

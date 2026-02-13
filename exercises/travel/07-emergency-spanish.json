@@ -1,0 +1,193 @@
+{
+  "lessonId": "travel-07-emergency-spanish",
+  "title": "긴급상황 - Emergencias (스페인어)",
+  "totalPoints": 124,
+  "passingScore": 74,
+  "exercises": [
+    {
+      "id": "t07s-01",
+      "type": "translation",
+      "direction": "ko-to-es",
+      "prompt": "도와주세요!",
+      "answer": "¡Ayuda!",
+      "alternatives": [
+        "¡Ayuda!",
+        "Ayuda!",
+        "Ayuda",
+        "¡Socorro!",
+        "Socorro!"
+      ],
+      "hint": "'도움' = ayuda, 또는 '구조' = socorro",
+      "points": 10
+    },
+    {
+      "id": "t07s-02",
+      "type": "translation",
+      "direction": "ko-to-es",
+      "prompt": "병원에 가야 해요",
+      "answer": "Necesito ir al hospital",
+      "alternatives": [
+        "Necesito ir al hospital",
+        "Necesito ir al hospital.",
+        "Tengo que ir al hospital"
+      ],
+      "hint": "'필요하다' = necesito, '가다' = ir, '병원' = hospital",
+      "points": 10
+    },
+    {
+      "id": "t07s-03",
+      "type": "translation",
+      "direction": "ko-to-es",
+      "prompt": "약국이 어디에 있나요?",
+      "answer": "¿Dónde hay una farmacia?",
+      "alternatives": [
+        "¿Dónde hay una farmacia?",
+        "Dónde hay una farmacia?",
+        "Donde hay una farmacia?",
+        "¿Dónde hay una farmacia",
+        "¿Dónde está la farmacia?"
+      ],
+      "hint": "'어디에 있다' = dónde hay, '약국' = farmacia",
+      "points": 10
+    },
+    {
+      "id": "t07s-04",
+      "type": "translation",
+      "direction": "ko-to-es",
+      "prompt": "여권을 잃어버렸어요",
+      "answer": "He perdido el pasaporte",
+      "alternatives": [
+        "He perdido el pasaporte",
+        "He perdido el pasaporte."
+      ],
+      "hint": "'잃어버렸다' = he perdido, '여권' = pasaporte",
+      "points": 10
+    },
+    {
+      "id": "t07s-05",
+      "type": "translation",
+      "direction": "ko-to-es",
+      "prompt": "지갑을 도난당했어요",
+      "answer": "Me han robado la cartera",
+      "alternatives": [
+        "Me han robado la cartera",
+        "Me han robado la cartera."
+      ],
+      "hint": "'도난당했다' = me han robado, '지갑' = cartera",
+      "points": 10
+    },
+    {
+      "id": "t07s-06",
+      "type": "translation",
+      "direction": "ko-to-es",
+      "prompt": "경찰을 불러주세요",
+      "answer": "Llame a la policía, por favor",
+      "alternatives": [
+        "Llame a la policía, por favor",
+        "Llame a la policía por favor",
+        "Llame a la policía, por favor."
+      ],
+      "hint": "'전화하다/부르다' = llame (경어 명령형), '경찰' = policía",
+      "points": 10
+    },
+    {
+      "id": "t07s-07",
+      "type": "translation",
+      "direction": "ko-to-es",
+      "prompt": "한국 대사관에 연락하고 싶어요",
+      "answer": "Quiero contactar con la embajada de Corea",
+      "alternatives": [
+        "Quiero contactar con la embajada de Corea",
+        "Quiero contactar con la embajada de Corea."
+      ],
+      "hint": "'~하고 싶다' = quiero, '연락하다' = contactar, '대사관' = embajada",
+      "points": 10
+    },
+    {
+      "id": "t07s-08",
+      "type": "multiple-choice",
+      "prompt": "유럽 공통 긴급전화 번호는 무엇인가요?",
+      "options": ["091", "092", "112", "061"],
+      "answer": 2,
+      "explanation": "112는 유럽 공통 긴급전화 번호로, 경찰, 소방, 구급 통합 서비스입니다.",
+      "points": 5
+    },
+    {
+      "id": "t07s-09",
+      "type": "multiple-choice",
+      "prompt": "'farmacia'의 뜻은 무엇인가요?",
+      "options": ["병원", "약국", "경찰서", "대사관"],
+      "answer": 1,
+      "explanation": "farmacia(파르마시아)는 '약국'을 뜻합니다. 병원은 hospital, 경찰서는 comisaría, 대사관은 embajada입니다.",
+      "points": 5
+    },
+    {
+      "id": "t07s-10",
+      "type": "multiple-choice",
+      "prompt": "'Me duele la cabeza'의 뜻은 무엇인가요?",
+      "options": [
+        "배가 아파요",
+        "머리가 아파요",
+        "팔이 아파요",
+        "열이 있어요"
+      ],
+      "answer": 1,
+      "explanation": "'Me duele'는 '아프다', 'la cabeza'는 '머리'를 뜻합니다. '머리가 아파요'가 정답입니다.",
+      "points": 5
+    },
+    {
+      "id": "t07s-11",
+      "type": "fill-blank",
+      "prompt": "___ perdido el pasaporte. (여권을 잃어버렸어요.)",
+      "answer": "He",
+      "alternatives": ["He", "he"],
+      "explanation": "'He perdido'는 현재완료형으로 '잃어버렸다'를 뜻합니다. He는 haber 동사의 1인칭 형태입니다.",
+      "points": 8
+    },
+    {
+      "id": "t07s-12",
+      "type": "fill-blank",
+      "prompt": "Me ___ aquí. (여기가 아파요.)",
+      "answer": "duele",
+      "alternatives": ["duele"],
+      "explanation": "'Me duele'는 '나에게 아프다'를 뜻하는 표현으로, duele는 doler 동사의 3인칭 단수형입니다.",
+      "points": 8
+    },
+    {
+      "id": "t07s-13",
+      "type": "translation",
+      "direction": "ko-to-es",
+      "prompt": "열이 있어요",
+      "answer": "Tengo fiebre",
+      "alternatives": [
+        "Tengo fiebre",
+        "Tengo fiebre."
+      ],
+      "hint": "'가지고 있다' = tengo, '열' = fiebre",
+      "points": 10
+    },
+    {
+      "id": "t07s-14",
+      "type": "multiple-choice",
+      "prompt": "'Necesito ir al hospital'의 뜻은 무엇인가요?",
+      "options": [
+        "병원이 어디에 있나요?",
+        "병원에 가야 해요",
+        "병원에서 왔어요",
+        "병원을 찾고 있어요"
+      ],
+      "answer": 1,
+      "explanation": "necesito = 필요하다, ir = 가다, al hospital = 병원에. '병원에 가야 해요'가 정답입니다.",
+      "points": 5
+    },
+    {
+      "id": "t07s-15",
+      "type": "fill-blank",
+      "prompt": "Me han ___ la cartera. (지갑을 도난당했어요.)",
+      "answer": "robado",
+      "alternatives": ["robado"],
+      "explanation": "robado는 동사 robar(훔치다)의 과거분사입니다. 'Me han robado'는 '나에게서 훔쳤다/도난당했다'를 뜻합니다.",
+      "points": 8
+    }
+  ]
+}

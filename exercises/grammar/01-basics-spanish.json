@@ -1,0 +1,145 @@
+{
+  "lessonId": "basics-spanish",
+  "language": "spanish",
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "translation",
+      "question": "안녕하세요",
+      "answer": "Hola",
+      "alternatives": ["Buenos dias"],
+      "hint": "카탈루냐어와 동일한 인사입니다",
+      "points": 5
+    },
+    {
+      "id": "ex2",
+      "type": "translation",
+      "question": "감사합니다",
+      "answer": "Gracias",
+      "alternatives": ["Muchas gracias"],
+      "hint": "카탈루냐어 Gracies와 비슷하지만 철자가 다릅니다",
+      "points": 5
+    },
+    {
+      "id": "ex3",
+      "type": "translation",
+      "question": "실례합니다",
+      "answer": "Perdone",
+      "alternatives": ["Disculpe"],
+      "hint": "격식체 (usted) 표현입니다",
+      "points": 5
+    },
+    {
+      "id": "ex4",
+      "type": "translation",
+      "question": "부탁합니다",
+      "answer": "Por favor",
+      "alternatives": [],
+      "hint": "두 단어로 이루어진 표현입니다",
+      "points": 10
+    },
+    {
+      "id": "ex5",
+      "type": "translation",
+      "question": "좋은 아침이에요",
+      "answer": "Buenos dias",
+      "alternatives": [],
+      "hint": "'좋은(buenos) 날들(dias)'이라는 뜻입니다. 복수형을 사용합니다",
+      "points": 5
+    },
+    {
+      "id": "ex6",
+      "type": "translation",
+      "question": "죄송합니다",
+      "answer": "Lo siento",
+      "alternatives": [],
+      "hint": "직역하면 '그것을 느낍니다'라는 뜻입니다",
+      "points": 5
+    },
+    {
+      "id": "ex7",
+      "type": "translation",
+      "question": "이해하지 못합니다",
+      "answer": "No entiendo",
+      "alternatives": [],
+      "hint": "No + 동사(이해하다, 1인칭) 구조입니다",
+      "points": 10
+    },
+    {
+      "id": "ex8",
+      "type": "multiple-choice",
+      "question": "스페인어로 숫자 '7'은 무엇인가요?",
+      "options": ["cinco", "seis", "siete", "ocho"],
+      "answer": 2,
+      "hint": "발음이 '시에떼'입니다",
+      "points": 5
+    },
+    {
+      "id": "ex9",
+      "type": "multiple-choice",
+      "question": "스페인어로 '천만에요'는 무엇인가요?",
+      "options": ["Gracias", "Por favor", "De nada", "Perdone"],
+      "answer": 2,
+      "hint": "'아무것도 아닌(nada)'이라는 단어가 들어갑니다",
+      "points": 5
+    },
+    {
+      "id": "ex10",
+      "type": "multiple-choice",
+      "question": "'Buenas noches'는 무슨 뜻인가요?",
+      "options": ["좋은 아침이에요", "좋은 오후예요", "좋은 밤이에요", "안녕히 가세요"],
+      "answer": 2,
+      "hint": "noches = 밤들",
+      "points": 5
+    },
+    {
+      "id": "ex11",
+      "type": "fill-blank",
+      "question": "빈칸에 알맞은 스페인어를 넣으세요: 좋은 오후예요",
+      "context": "Buenas ___",
+      "answer": "tardes",
+      "alternatives": [],
+      "hint": "오후를 뜻하는 스페인어 단어의 복수형입니다",
+      "points": 5
+    },
+    {
+      "id": "ex12",
+      "type": "fill-blank",
+      "question": "빈칸에 알맞은 숫자를 스페인어로 넣으세요: 15",
+      "context": "___",
+      "answer": "quince",
+      "alternatives": [],
+      "hint": "발음이 '낀세'입니다",
+      "points": 5
+    },
+    {
+      "id": "ex13",
+      "type": "translation",
+      "question": "안녕히 가세요",
+      "answer": "Adios",
+      "alternatives": ["Hasta luego"],
+      "hint": "카탈루냐어 Adeu와 비슷합니다",
+      "points": 5
+    },
+    {
+      "id": "ex14",
+      "type": "multiple-choice",
+      "question": "스페인어로 숫자 '20'은 무엇인가요?",
+      "options": ["dieciocho", "diecinueve", "veinte", "treinta"],
+      "answer": 2,
+      "hint": "발음이 '베인떼'입니다",
+      "points": 5
+    },
+    {
+      "id": "ex15",
+      "type": "translation",
+      "question": "저는 한국 사람이에요 (남성)",
+      "answer": "Soy coreano",
+      "alternatives": ["Soy de Corea"],
+      "hint": "Soy = 나는 ~이다",
+      "points": 10
+    }
+  ],
+  "passingScore": 60,
+  "totalPoints": 90
+}

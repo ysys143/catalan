@@ -1,0 +1,157 @@
+{
+  "lessonId": "travel-03-restaurant-catalan",
+  "title": "식당에서 - 카탈루냐어 연습",
+  "totalPoints": 101,
+  "passingScore": 61,
+  "exercises": [
+    {
+      "id": "t03-cat-ex01",
+      "type": "translation",
+      "prompt": "두 명 자리 있나요?",
+      "answer": "Tenen taula per a dues persones?",
+      "alternatives": [
+        "Tenen taula per a dues persones",
+        "Tenen taula per a dos?"
+      ],
+      "hint": "Tenen = 가지고 있나요, taula = 테이블",
+      "points": 10
+    },
+    {
+      "id": "t03-cat-ex02",
+      "type": "translation",
+      "prompt": "메뉴 좀 주세요",
+      "answer": "La carta, si us plau",
+      "alternatives": [
+        "La carta, si us plau.",
+        "La carta si us plau",
+        "El menú, si us plau"
+      ],
+      "hint": "carta = 메뉴, si us plau = 부탁합니다",
+      "points": 10
+    },
+    {
+      "id": "t03-cat-ex03",
+      "type": "translation",
+      "prompt": "추천 메뉴가 뭔가요?",
+      "answer": "Què ens recomana?",
+      "alternatives": [
+        "Què ens recomana",
+        "Que ens recomana?"
+      ],
+      "hint": "Què = 무엇, recomanar = 추천하다",
+      "points": 10
+    },
+    {
+      "id": "t03-cat-ex04",
+      "type": "translation",
+      "prompt": "이거 주세요",
+      "answer": "Voldria això, si us plau",
+      "alternatives": [
+        "Voldria això, si us plau.",
+        "Voldria això si us plau",
+        "Això, si us plau"
+      ],
+      "hint": "Voldria = ~를 원합니다, això = 이것",
+      "points": 10
+    },
+    {
+      "id": "t03-cat-ex05",
+      "type": "translation",
+      "prompt": "계산서 주세요",
+      "answer": "El compte, si us plau",
+      "alternatives": [
+        "El compte, si us plau.",
+        "El compte si us plau"
+      ],
+      "hint": "compte = 계산서",
+      "points": 10
+    },
+    {
+      "id": "t03-cat-ex06",
+      "type": "translation",
+      "prompt": "알레르기가 있어요",
+      "answer": "Tinc al·lèrgies",
+      "alternatives": [
+        "Tinc al·lèrgies.",
+        "Tinc allergies"
+      ],
+      "hint": "Tinc = 저는 ~가 있습니다",
+      "points": 10
+    },
+    {
+      "id": "t03-cat-ex07",
+      "type": "translation",
+      "prompt": "맛있었어요",
+      "answer": "Estava molt bo",
+      "alternatives": [
+        "Estava molt bo.",
+        "Estava molt bo!",
+        "Ha estat molt bo"
+      ],
+      "hint": "Estava = ~이었습니다, molt bo = 매우 좋은/맛있는",
+      "points": 10
+    },
+    {
+      "id": "t03-cat-ex08",
+      "type": "multiple-choice",
+      "prompt": "'Pa amb tomàquet'는 무엇인가요?",
+      "options": [
+        "토마토 수프",
+        "구운 빵에 토마토를 문질러 올리브유를 뿌린 것",
+        "토마토 파스타",
+        "토마토 샐러드"
+      ],
+      "answer": 1,
+      "explanation": "Pa amb tomàquet는 카탈루냐의 대표 음식으로, 구운 빵에 토마토를 문질러 올리브유와 소금을 뿌린 간단하지만 맛있는 요리입니다.",
+      "points": 5
+    },
+    {
+      "id": "t03-cat-ex09",
+      "type": "multiple-choice",
+      "prompt": "'El compte, si us plau'의 올바른 뜻은?",
+      "options": [
+        "메뉴 주세요",
+        "물 주세요",
+        "계산서 주세요",
+        "영수증 주세요"
+      ],
+      "answer": 2,
+      "explanation": "compte는 '계산서'를 의미합니다. 메뉴는 'la carta', 물은 'aigua'입니다.",
+      "points": 5
+    },
+    {
+      "id": "t03-cat-ex10",
+      "type": "multiple-choice",
+      "prompt": "'맥주'를 카탈루냐어로 올바르게 표현한 것은?",
+      "options": [
+        "cerveza",
+        "cervesa",
+        "birra",
+        "bière"
+      ],
+      "answer": 1,
+      "explanation": "카탈루냐어로 맥주는 'cervesa'입니다. 'cerveza'는 스페인어 형태입니다.",
+      "points": 5
+    },
+    {
+      "id": "t03-cat-ex11",
+      "type": "fill-blank",
+      "prompt": "Voldria _____, si us plau.",
+      "answer": "això",
+      "alternatives": [
+        "aixo"
+      ],
+      "context": "'이거 주세요'를 완성하세요.",
+      "points": 8
+    },
+    {
+      "id": "t03-cat-ex12",
+      "type": "fill-blank",
+      "prompt": "Puc pagar amb _____?",
+      "answer": "targeta",
+      "alternatives": [],
+      "context": "'카드로 결제할 수 있나요?'를 완성하세요.",
+      "points": 8
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "lessonId": "sentences-spanish",
+  "language": "spanish",
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "translation",
+      "question": "지하철이 어디예요?",
+      "answer": "Donde esta el metro?",
+      "alternatives": ["Donde esta la estacion de metro?"],
+      "hint": "Donde = 어디, esta = ~이다 (위치)",
+      "points": 10
+    },
+    {
+      "id": "ex2",
+      "type": "translation",
+      "question": "이거 얼마예요?",
+      "answer": "Cuanto cuesta esto?",
+      "alternatives": ["Cuanto vale esto?"],
+      "hint": "Cuanto = 얼마, cuesta = 비용이 든다, esto = 이것",
+      "points": 10
+    },
+    {
+      "id": "ex3",
+      "type": "translation",
+      "question": "제 이름은 민수입니다",
+      "answer": "Me llamo Minsu",
+      "alternatives": [],
+      "hint": "Me llamo = 제 이름은 ~입니다 (직역: 나는 나를 ~라고 부른다)",
+      "points": 10
+    },
+    {
+      "id": "ex4",
+      "type": "translation",
+      "question": "이 근처에 약국이 있나요?",
+      "answer": "Hay una farmacia cerca?",
+      "alternatives": ["Hay alguna farmacia cerca?"],
+      "hint": "Hay = ~이 있다, cerca = 가까이에",
+      "points": 10
+    },
+    {
+      "id": "ex5",
+      "type": "multiple-choice",
+      "question": "스페인어에서 '그 박물관'을 올바르게 표현한 것은?",
+      "options": ["la museo", "el museo", "un museo", "los museo"],
+      "answer": 1,
+      "hint": "museo는 남성 명사이므로 남성 정관사를 씁니다",
+      "points": 5
+    },
+    {
+      "id": "ex6",
+      "type": "multiple-choice",
+      "question": "'Donde'는 무슨 뜻인가요?",
+      "options": ["무엇", "언제", "어디", "얼마"],
+      "answer": 2,
+      "hint": "장소를 물을 때 쓰는 의문사입니다",
+      "points": 5
+    },
+    {
+      "id": "ex7",
+      "type": "fill-blank",
+      "question": "빈칸을 채우세요: 스페인어를 못 해요 -> ___ hablo espanol.",
+      "context": "___ hablo espanol.",
+      "answer": "No",
+      "alternatives": [],
+      "hint": "부정문은 동사 앞에 이 단어를 놓으면 됩니다",
+      "points": 5
+    },
+    {
+      "id": "ex8",
+      "type": "fill-blank",
+      "question": "빈칸을 채우세요: 바르셀로나가 좋아요 -> Me gusta ___.",
+      "context": "Me gusta ___.",
+      "answer": "Barcelona",
+      "alternatives": [],
+      "hint": "도시 이름을 넣으세요",
+      "points": 5
+    },
+    {
+      "id": "ex9",
+      "type": "multiple-choice",
+      "question": "스페인어에서 'Hay'는 무슨 뜻인가요?",
+      "options": ["나는 ~이다", "~이 있다", "나는 간다", "얼마예요?"],
+      "answer": 1,
+      "hint": "영어의 'There is/There are'에 해당합니다",
+      "points": 5
+    },
+    {
+      "id": "ex10",
+      "type": "translation",
+      "question": "저는 한국에서 왔어요",
+      "answer": "Soy de Corea",
+      "alternatives": [],
+      "hint": "Soy de = ~에서 왔어요 / ~출신이에요",
+      "points": 10
+    },
+    {
+      "id": "ex11",
+      "type": "multiple-choice",
+      "question": "'Cuando cierra?'는 무슨 뜻인가요?",
+      "options": ["얼마예요?", "언제 열어요?", "언제 닫아요?", "어디에 있어요?"],
+      "answer": 2,
+      "hint": "Cuando = 언제, cierra = 닫다",
+      "points": 5
+    },
+    {
+      "id": "ex12",
+      "type": "fill-blank",
+      "question": "빈칸을 채우세요: 화장실이 어디예요? -> Donde esta ___ bano?",
+      "context": "Donde esta ___ bano?",
+      "answer": "el",
+      "alternatives": [],
+      "hint": "bano는 남성 명사이므로 남성 정관사가 필요합니다",
+      "points": 5
+    },
+    {
+      "id": "ex13",
+      "type": "translation",
+      "question": "이게 뭐예요?",
+      "answer": "Que es esto?",
+      "alternatives": [],
+      "hint": "Que = 무엇, esto = 이것",
+      "points": 5
+    }
+  ],
+  "passingScore": 60,
+  "totalPoints": 90
+}

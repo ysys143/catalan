@@ -1,0 +1,156 @@
+{
+  "lessonId": "travel-03-restaurant-spanish",
+  "title": "식당에서 - 스페인어 연습",
+  "totalPoints": 101,
+  "passingScore": 61,
+  "exercises": [
+    {
+      "id": "t03-spa-ex01",
+      "type": "translation",
+      "prompt": "두 명 자리 있나요?",
+      "answer": "¿Tienen mesa para dos personas?",
+      "alternatives": [
+        "Tienen mesa para dos personas?",
+        "¿Tienen mesa para dos?",
+        "Tienen mesa para dos?"
+      ],
+      "hint": "¿Tienen...? = 가지고 있나요?, mesa = 테이블",
+      "points": 10
+    },
+    {
+      "id": "t03-spa-ex02",
+      "type": "translation",
+      "prompt": "메뉴 좀 주세요",
+      "answer": "La carta, por favor",
+      "alternatives": [
+        "La carta, por favor.",
+        "La carta por favor",
+        "El menú, por favor"
+      ],
+      "hint": "carta = 메뉴, por favor = 부탁합니다",
+      "points": 10
+    },
+    {
+      "id": "t03-spa-ex03",
+      "type": "translation",
+      "prompt": "추천 메뉴가 뭔가요?",
+      "answer": "¿Qué nos recomienda?",
+      "alternatives": [
+        "Qué nos recomienda?",
+        "Que nos recomienda?"
+      ],
+      "hint": "¿Qué...? = 무엇, recomendar = 추천하다",
+      "points": 10
+    },
+    {
+      "id": "t03-spa-ex04",
+      "type": "translation",
+      "prompt": "이거 주세요",
+      "answer": "Querría esto, por favor",
+      "alternatives": [
+        "Querría esto, por favor.",
+        "Querría esto por favor",
+        "Esto, por favor"
+      ],
+      "hint": "Querría = ~를 원합니다, esto = 이것",
+      "points": 10
+    },
+    {
+      "id": "t03-spa-ex05",
+      "type": "translation",
+      "prompt": "계산서 주세요",
+      "answer": "La cuenta, por favor",
+      "alternatives": [
+        "La cuenta, por favor.",
+        "La cuenta por favor"
+      ],
+      "hint": "cuenta = 계산서",
+      "points": 10
+    },
+    {
+      "id": "t03-spa-ex06",
+      "type": "translation",
+      "prompt": "알레르기가 있어요",
+      "answer": "Tengo alergias",
+      "alternatives": [
+        "Tengo alergias.",
+        "Tengo alergia"
+      ],
+      "hint": "Tengo = 저는 ~가 있습니다",
+      "points": 10
+    },
+    {
+      "id": "t03-spa-ex07",
+      "type": "translation",
+      "prompt": "맛있었어요",
+      "answer": "Estaba muy bueno",
+      "alternatives": [
+        "Estaba muy bueno.",
+        "Estaba muy bueno!",
+        "Estaba muy rico"
+      ],
+      "hint": "Estaba = ~이었습니다, muy bueno = 매우 맛있는",
+      "points": 10
+    },
+    {
+      "id": "t03-spa-ex08",
+      "type": "multiple-choice",
+      "prompt": "'Pan con tomate'는 무엇인가요?",
+      "options": [
+        "토마토 수프",
+        "구운 빵에 토마토를 문질러 올리브유를 뿌린 것",
+        "토마토 파스타",
+        "토마토 샐러드"
+      ],
+      "answer": 1,
+      "explanation": "Pan con tomate (카탈루냐어: Pa amb tomàquet)는 카탈루냐의 대표 음식으로, 구운 빵에 토마토를 문질러 올리브유와 소금을 뿌린 요리입니다.",
+      "points": 5
+    },
+    {
+      "id": "t03-spa-ex09",
+      "type": "multiple-choice",
+      "prompt": "'La cuenta, por favor'의 올바른 뜻은?",
+      "options": [
+        "메뉴 주세요",
+        "물 주세요",
+        "계산서 주세요",
+        "영수증 주세요"
+      ],
+      "answer": 2,
+      "explanation": "cuenta는 '계산서'를 의미합니다. 메뉴는 'la carta', 물은 'agua'입니다.",
+      "points": 5
+    },
+    {
+      "id": "t03-spa-ex10",
+      "type": "multiple-choice",
+      "prompt": "'테이블'을 스페인어로 올바르게 표현한 것은?",
+      "options": [
+        "taula",
+        "mesa",
+        "tabla",
+        "tavola"
+      ],
+      "answer": 1,
+      "explanation": "스페인어로 테이블은 'mesa'입니다. 'taula'는 카탈루냐어입니다.",
+      "points": 5
+    },
+    {
+      "id": "t03-spa-ex11",
+      "type": "fill-blank",
+      "prompt": "Querría _____, por favor.",
+      "answer": "esto",
+      "alternatives": [],
+      "context": "'이거 주세요'를 완성하세요.",
+      "points": 8
+    },
+    {
+      "id": "t03-spa-ex12",
+      "type": "fill-blank",
+      "prompt": "¿Puedo pagar con _____?",
+      "answer": "tarjeta",
+      "alternatives": [],
+      "context": "'카드로 결제할 수 있나요?'를 완성하세요.",
+      "points": 8
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "lessonId": "sentences-catalan",
+  "language": "catalan",
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "translation",
+      "question": "지하철이 어디예요?",
+      "answer": "On es el metro?",
+      "alternatives": ["On es l'estacio de metro?"],
+      "hint": "On = 어디, es = ~이다",
+      "points": 10
+    },
+    {
+      "id": "ex2",
+      "type": "translation",
+      "question": "이거 얼마예요?",
+      "answer": "Quant costa aixo?",
+      "alternatives": ["Quant val aixo?"],
+      "hint": "Quant = 얼마, costa = 비용이 든다, aixo = 이것",
+      "points": 10
+    },
+    {
+      "id": "ex3",
+      "type": "translation",
+      "question": "제 이름은 민수입니다",
+      "answer": "Em dic Minsu",
+      "alternatives": [],
+      "hint": "Em dic = 제 이름은 ~입니다 (직역: 나는 나를 ~라고 부른다)",
+      "points": 10
+    },
+    {
+      "id": "ex4",
+      "type": "translation",
+      "question": "이 근처에 약국이 있나요?",
+      "answer": "Hi ha una farmacia a prop?",
+      "alternatives": [],
+      "hint": "Hi ha = ~이 있다, a prop = 가까이에",
+      "points": 10
+    },
+    {
+      "id": "ex5",
+      "type": "multiple-choice",
+      "question": "카탈루냐어에서 '그 박물관'을 올바르게 표현한 것은?",
+      "options": ["la museu", "el museu", "un museu", "les museu"],
+      "answer": 1,
+      "hint": "museu는 남성 명사이므로 남성 정관사를 씁니다",
+      "points": 5
+    },
+    {
+      "id": "ex6",
+      "type": "multiple-choice",
+      "question": "'On'은 무슨 뜻인가요?",
+      "options": ["무엇", "언제", "어디", "얼마"],
+      "answer": 2,
+      "hint": "장소를 물을 때 쓰는 의문사입니다",
+      "points": 5
+    },
+    {
+      "id": "ex7",
+      "type": "fill-blank",
+      "question": "빈칸을 채우세요: 카탈루냐어를 못 해요 -> ___ parlo catala.",
+      "context": "___ parlo catala.",
+      "answer": "No",
+      "alternatives": [],
+      "hint": "부정문은 동사 앞에 이 단어를 놓으면 됩니다",
+      "points": 5
+    },
+    {
+      "id": "ex8",
+      "type": "fill-blank",
+      "question": "빈칸을 채우세요: 바르셀로나가 좋아요 -> M'agrada ___.",
+      "context": "M'agrada ___.",
+      "answer": "Barcelona",
+      "alternatives": [],
+      "hint": "바르셀로나 도시 이름을 카탈루냐어로 쓰세요",
+      "points": 5
+    },
+    {
+      "id": "ex9",
+      "type": "multiple-choice",
+      "question": "카탈루냐어에서 'Hi ha'는 무슨 뜻인가요?",
+      "options": ["나는 ~이다", "~이 있다", "나는 간다", "얼마예요?"],
+      "answer": 1,
+      "hint": "영어의 'There is/There are'에 해당합니다",
+      "points": 5
+    },
+    {
+      "id": "ex10",
+      "type": "translation",
+      "question": "저는 한국에서 왔어요",
+      "answer": "Soc de Corea",
+      "alternatives": [],
+      "hint": "Soc de = ~에서 왔어요 / ~출신이에요",
+      "points": 10
+    },
+    {
+      "id": "ex11",
+      "type": "multiple-choice",
+      "question": "'Quan tanca?'는 무슨 뜻인가요?",
+      "options": ["얼마예요?", "언제 열어요?", "언제 닫아요?", "어디에 있어요?"],
+      "answer": 2,
+      "hint": "Quan = 언제, tanca = 닫다",
+      "points": 5
+    },
+    {
+      "id": "ex12",
+      "type": "fill-blank",
+      "question": "빈칸을 채우세요: 화장실이 어디예요? -> On es ___ lavabo?",
+      "context": "On es ___ lavabo?",
+      "answer": "el",
+      "alternatives": [],
+      "hint": "lavabo는 남성 명사이므로 남성 정관사가 필요합니다",
+      "points": 5
+    },
+    {
+      "id": "ex13",
+      "type": "translation",
+      "question": "이게 뭐예요?",
+      "answer": "Que es aixo?",
+      "alternatives": [],
+      "hint": "Que = 무엇, aixo = 이것",
+      "points": 5
+    }
+  ],
+  "passingScore": 60,
+  "totalPoints": 90
+}

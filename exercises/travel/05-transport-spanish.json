@@ -1,0 +1,200 @@
+{
+  "lessonId": "travel-05-transport-spanish",
+  "title": "교통 - El transporte (스페인어)",
+  "totalPoints": 124,
+  "passingScore": 74,
+  "exercises": [
+    {
+      "id": "t05s-01",
+      "type": "translation",
+      "direction": "ko-to-es",
+      "prompt": "...까지 어떻게 가나요?",
+      "answer": "¿Cómo puedo llegar a...?",
+      "alternatives": [
+        "¿Cómo puedo llegar a...?",
+        "Cómo puedo llegar a...?",
+        "Como puedo llegar a...?",
+        "Cómo puedo llegar a...",
+        "¿Cómo puedo llegar a ...?"
+      ],
+      "hint": "'어떻게' = cómo, '할 수 있다' = puedo, '도착하다' = llegar",
+      "points": 10
+    },
+    {
+      "id": "t05s-02",
+      "type": "translation",
+      "direction": "ko-to-es",
+      "prompt": "표 한 장 주세요",
+      "answer": "Un billete, por favor",
+      "alternatives": [
+        "Un billete, por favor",
+        "Un billete por favor",
+        "Un billete, por favor."
+      ],
+      "hint": "'표' = billete, '주세요' = por favor",
+      "points": 10
+    },
+    {
+      "id": "t05s-03",
+      "type": "translation",
+      "direction": "ko-to-es",
+      "prompt": "이 버스가 바르셀로네타에 가나요?",
+      "answer": "¿Este autobús va a la Barceloneta?",
+      "alternatives": [
+        "¿Este autobús va a la Barceloneta?",
+        "Este autobús va a la Barceloneta?",
+        "¿Este autobús va a la Barceloneta",
+        "¿Este autobús va a Barceloneta?"
+      ],
+      "hint": "'이' = este, '버스' = autobús, '가다' = va (3인칭)",
+      "points": 10
+    },
+    {
+      "id": "t05s-04",
+      "type": "translation",
+      "direction": "ko-to-es",
+      "prompt": "어디서 내려야 하나요?",
+      "answer": "¿Dónde tengo que bajar?",
+      "alternatives": [
+        "¿Dónde tengo que bajar?",
+        "Dónde tengo que bajar?",
+        "Donde tengo que bajar?",
+        "¿Dónde tengo que bajar"
+      ],
+      "hint": "'어디서' = dónde, '해야 하다' = tengo que, '내리다' = bajar",
+      "points": 10
+    },
+    {
+      "id": "t05s-05",
+      "type": "translation",
+      "direction": "ko-to-es",
+      "prompt": "다음 역은 어디인가요?",
+      "answer": "¿Cuál es la próxima parada?",
+      "alternatives": [
+        "¿Cuál es la próxima parada?",
+        "Cuál es la próxima parada?",
+        "Cual es la próxima parada?",
+        "¿Cuál es la próxima parada"
+      ],
+      "hint": "'어느' = cuál, '다음의' = próxima, '역/정류장' = parada",
+      "points": 10
+    },
+    {
+      "id": "t05s-06",
+      "type": "multiple-choice",
+      "prompt": "'지하철'을 스페인어로 무엇이라 하나요?",
+      "options": ["autobús", "metro", "tren", "tranvía"],
+      "answer": 1,
+      "explanation": "metro(메뜨로)는 지하철을 뜻합니다. autobús는 버스, tren은 기차, tranvía는 트램입니다.",
+      "points": 5
+    },
+    {
+      "id": "t05s-07",
+      "type": "multiple-choice",
+      "prompt": "'내리다'를 스페인어로 무엇이라 하나요?",
+      "options": ["subir", "ir", "bajar", "llegar"],
+      "answer": 2,
+      "explanation": "bajar(바하르)는 '내리다'를 뜻합니다. subir는 '타다', ir는 '가다', llegar는 '도착하다'입니다.",
+      "points": 5
+    },
+    {
+      "id": "t05s-08",
+      "type": "multiple-choice",
+      "prompt": "'¿Cómo puedo llegar a la playa?'의 뜻은 무엇인가요?",
+      "options": [
+        "해변은 어디에 있나요?",
+        "해변까지 어떻게 가나요?",
+        "해변까지 얼마나 걸리나요?",
+        "해변에 버스가 가나요?"
+      ],
+      "answer": 1,
+      "explanation": "'¿Cómo puedo llegar a...?'는 '...까지 어떻게 가나요?'라는 뜻입니다. cómo = 어떻게, puedo = 할 수 있다, llegar = 도착하다.",
+      "points": 5
+    },
+    {
+      "id": "t05s-09",
+      "type": "fill-blank",
+      "prompt": "¿Dónde ___ que bajar? (어디서 내려야 하나요?)",
+      "answer": "tengo",
+      "alternatives": ["tengo"],
+      "explanation": "'tengo que + 동사원형'은 '~해야 하다'를 뜻하며, 1인칭 형태는 'tengo'입니다.",
+      "points": 8
+    },
+    {
+      "id": "t05s-10",
+      "type": "fill-blank",
+      "prompt": "¿Cómo puedo ___ a la Sagrada Familia? (사그라다 파밀리아까지 어떻게 가나요?)",
+      "answer": "llegar",
+      "alternatives": ["llegar"],
+      "explanation": "llegar는 '도착하다/가다'를 뜻하며, '¿Cómo puedo llegar a...?'는 '...까지 어떻게 가나요?'입니다.",
+      "points": 8
+    },
+    {
+      "id": "t05s-11",
+      "type": "translation",
+      "direction": "ko-to-es",
+      "prompt": "여기서 멀어요?",
+      "answer": "¿Está lejos de aquí?",
+      "alternatives": [
+        "¿Está lejos de aquí?",
+        "Está lejos de aquí?",
+        "Esta lejos de aquí?",
+        "¿Está lejos de aquí"
+      ],
+      "hint": "'멀다' = lejos, '여기서' = de aquí",
+      "points": 10
+    },
+    {
+      "id": "t05s-12",
+      "type": "translation",
+      "direction": "ko-to-es",
+      "prompt": "마지막 지하철은 몇 시인가요?",
+      "answer": "¿A qué hora es el último metro?",
+      "alternatives": [
+        "¿A qué hora es el último metro?",
+        "A qué hora es el último metro?",
+        "¿A qué hora es el último metro",
+        "A que hora es el ultimo metro?"
+      ],
+      "hint": "'몇 시에' = a qué hora, '마지막' = último",
+      "points": 10
+    },
+    {
+      "id": "t05s-13",
+      "type": "translation",
+      "direction": "ko-to-es",
+      "prompt": "지하철 노선도 있나요?",
+      "answer": "¿Tiene un mapa del metro?",
+      "alternatives": [
+        "¿Tiene un mapa del metro?",
+        "Tiene un mapa del metro?",
+        "¿Tiene un mapa del metro"
+      ],
+      "hint": "'가지고 있다' = tiene (경어), '지도' = mapa, '지하철' = metro",
+      "points": 10
+    },
+    {
+      "id": "t05s-14",
+      "type": "multiple-choice",
+      "prompt": "'¿Dónde tengo que bajar?'의 뜻은 무엇인가요?",
+      "options": [
+        "어디서 타야 하나요?",
+        "어디서 내려야 하나요?",
+        "언제 내려야 하나요?",
+        "왜 내려야 하나요?"
+      ],
+      "answer": 1,
+      "explanation": "dónde = 어디서, tengo que = ~해야 하다, bajar = 내리다. '어디서 내려야 하나요?'가 정답입니다.",
+      "points": 5
+    },
+    {
+      "id": "t05s-15",
+      "type": "fill-blank",
+      "prompt": "¿Este autobús ___ a la Barceloneta? (이 버스가 바르셀로네타에 가나요?)",
+      "answer": "va",
+      "alternatives": ["va"],
+      "explanation": "'va'는 동사 ir(가다)의 3인칭 단수 현재형으로, '가다/간다'를 뜻합니다.",
+      "points": 8
+    }
+  ]
+}

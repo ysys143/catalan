@@ -1,0 +1,128 @@
+{
+  "lessonId": "verbs-catalan",
+  "language": "catalan",
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "translation",
+      "question": "커피 한 잔 주세요 (나는 커피를 원한다)",
+      "answer": "Vull un cafe",
+      "alternatives": ["Voldria un cafe"],
+      "hint": "Vull = 나는 원한다 (voler 동사 1인칭)",
+      "points": 10
+    },
+    {
+      "id": "ex2",
+      "type": "translation",
+      "question": "카드로 결제할 수 있나요?",
+      "answer": "Puc pagar amb targeta?",
+      "alternatives": [],
+      "hint": "Puc = 나는 할 수 있다 (poder 동사 1인칭), targeta = 카드",
+      "points": 10
+    },
+    {
+      "id": "ex3",
+      "type": "translation",
+      "question": "도움이 필요해요",
+      "answer": "Necessito ajuda",
+      "alternatives": [],
+      "hint": "Necessito = 나는 필요하다, ajuda = 도움",
+      "points": 10
+    },
+    {
+      "id": "ex4",
+      "type": "multiple-choice",
+      "question": "'Soc corea'에서 'soc'은 어떤 동사의 활용형인가요?",
+      "options": ["estar", "ser", "tenir", "voler"],
+      "answer": 1,
+      "hint": "본질적 특성(국적)을 나타내는 동사입니다",
+      "points": 5
+    },
+    {
+      "id": "ex5",
+      "type": "multiple-choice",
+      "question": "'Estic be'는 무슨 뜻인가요?",
+      "options": ["나는 한국인이다", "나는 괜찮다", "나는 원한다", "나는 간다"],
+      "answer": 1,
+      "hint": "estic은 estar 동사의 1인칭 현재형입니다 (상태를 나타냄)",
+      "points": 5
+    },
+    {
+      "id": "ex6",
+      "type": "fill-blank",
+      "question": "빈칸을 채우세요: 나는 질문이 있어요 -> ___ una pregunta.",
+      "context": "___ una pregunta.",
+      "answer": "Tinc",
+      "alternatives": [],
+      "hint": "tenir (가지다) 동사의 1인칭 현재형입니다",
+      "points": 5
+    },
+    {
+      "id": "ex7",
+      "type": "fill-blank",
+      "question": "빈칸을 채우세요: 다시 말씀해 주시겠어요? -> ___ repetir?",
+      "context": "___ repetir?",
+      "answer": "Pot",
+      "alternatives": [],
+      "hint": "poder (할 수 있다) 동사의 3인칭 현재형 (격식체)",
+      "points": 5
+    },
+    {
+      "id": "ex8",
+      "type": "translation",
+      "question": "여기 앉아도 되나요?",
+      "answer": "Puc seure aqui?",
+      "alternatives": ["Podem seure aqui?"],
+      "hint": "Puc = 나는 할 수 있다, seure = 앉다, aqui = 여기",
+      "points": 10
+    },
+    {
+      "id": "ex9",
+      "type": "translation",
+      "question": "사진 찍어도 되나요?",
+      "answer": "Puc fer una foto?",
+      "alternatives": [],
+      "hint": "fer = 하다/만들다, foto = 사진",
+      "points": 10
+    },
+    {
+      "id": "ex10",
+      "type": "multiple-choice",
+      "question": "voler 동사의 1인칭 현재형은 무엇인가요?",
+      "options": ["vol", "vols", "vull", "volem"],
+      "answer": 2,
+      "hint": "발음이 '부이'입니다",
+      "points": 5
+    },
+    {
+      "id": "ex11",
+      "type": "translation",
+      "question": "택시가 필요해요",
+      "answer": "Necessito un taxi",
+      "alternatives": [],
+      "hint": "Necessito = 나는 필요하다",
+      "points": 5
+    },
+    {
+      "id": "ex12",
+      "type": "fill-blank",
+      "question": "빈칸을 채우세요: 우리는 관광객이에요 -> ___ turistes.",
+      "context": "___ turistes.",
+      "answer": "Som",
+      "alternatives": [],
+      "hint": "ser 동사의 1인칭 복수(nosaltres) 현재형",
+      "points": 5
+    },
+    {
+      "id": "ex13",
+      "type": "multiple-choice",
+      "question": "'Vull comprar aixo'는 무슨 뜻인가요?",
+      "options": ["이것을 사고 싶어요", "이것을 볼 수 있나요?", "이것이 필요해요", "이것은 얼마예요?"],
+      "answer": 0,
+      "hint": "Vull = 원한다, comprar = 사다, aixo = 이것",
+      "points": 5
+    }
+  ],
+  "passingScore": 60,
+  "totalPoints": 90
+}

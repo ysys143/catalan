@@ -1,0 +1,154 @@
+{
+  "lessonId": "travel-04-shopping-catalan",
+  "title": "쇼핑할 때 - 카탈루냐어 연습",
+  "totalPoints": 101,
+  "passingScore": 61,
+  "exercises": [
+    {
+      "id": "t04-cat-ex01",
+      "type": "translation",
+      "prompt": "이거 얼마예요?",
+      "answer": "Quant costa això?",
+      "alternatives": [
+        "Quant costa això",
+        "Quant costa aixo?"
+      ],
+      "hint": "Quant costa = 얼마인가요, això = 이것",
+      "points": 10
+    },
+    {
+      "id": "t04-cat-ex02",
+      "type": "translation",
+      "prompt": "좀 더 싼 것 있나요?",
+      "answer": "Té alguna cosa més barata?",
+      "alternatives": [
+        "Té alguna cosa més barata",
+        "Te alguna cosa mes barata?"
+      ],
+      "hint": "barata = 싼 (여성형)",
+      "points": 10
+    },
+    {
+      "id": "t04-cat-ex03",
+      "type": "translation",
+      "prompt": "카드로 결제할 수 있나요?",
+      "answer": "Puc pagar amb targeta?",
+      "alternatives": [
+        "Puc pagar amb targeta",
+        "Puc pagar amb targeta de crèdit?"
+      ],
+      "hint": "Puc = ~할 수 있나요, pagar = 결제하다",
+      "points": 10
+    },
+    {
+      "id": "t04-cat-ex04",
+      "type": "translation",
+      "prompt": "이거 입어봐도 되나요?",
+      "answer": "Puc emprovar-me això?",
+      "alternatives": [
+        "Puc emprovar-me això",
+        "Puc emprovar-me aixo?"
+      ],
+      "hint": "emprovar-se = 입어보다/시험하다",
+      "points": 10
+    },
+    {
+      "id": "t04-cat-ex05",
+      "type": "translation",
+      "prompt": "다른 사이즈 있나요?",
+      "answer": "Té una altra talla?",
+      "alternatives": [
+        "Té una altra talla",
+        "Te una altra talla?"
+      ],
+      "hint": "talla = 사이즈, altra = 다른 (여성형)",
+      "points": 10
+    },
+    {
+      "id": "t04-cat-ex06",
+      "type": "translation",
+      "prompt": "영수증 주세요",
+      "answer": "El rebut, si us plau",
+      "alternatives": [
+        "El rebut, si us plau.",
+        "El rebut si us plau"
+      ],
+      "hint": "rebut = 영수증",
+      "points": 10
+    },
+    {
+      "id": "t04-cat-ex07",
+      "type": "translation",
+      "prompt": "그냥 구경하는 거예요",
+      "answer": "Només estic mirant",
+      "alternatives": [
+        "Només estic mirant.",
+        "Nomes estic mirant"
+      ],
+      "hint": "només = 단지, estic mirant = 보고 있는 중",
+      "points": 10
+    },
+    {
+      "id": "t04-cat-ex08",
+      "type": "multiple-choice",
+      "prompt": "'Quant costa això?'의 올바른 뜻은?",
+      "options": [
+        "이거 뭔가요?",
+        "이거 얼마예요?",
+        "이거 어디 있어요?",
+        "이거 있나요?"
+      ],
+      "answer": 1,
+      "explanation": "Quant costa는 '얼마인가요'를 뜻합니다. això는 '이것'입니다.",
+      "points": 5
+    },
+    {
+      "id": "t04-cat-ex09",
+      "type": "multiple-choice",
+      "prompt": "'가게'를 카탈루냐어로 올바르게 표현한 것은?",
+      "options": [
+        "tienda",
+        "botiga",
+        "magatzem",
+        "tenda"
+      ],
+      "answer": 1,
+      "explanation": "카탈루냐어로 가게는 'botiga'입니다. 'tienda'는 스페인어입니다.",
+      "points": 5
+    },
+    {
+      "id": "t04-cat-ex10",
+      "type": "multiple-choice",
+      "prompt": "가게에서 물건이 있는지 물을 때 사용하는 표현은?",
+      "options": [
+        "Puc...?",
+        "Quant...?",
+        "Té...?",
+        "On...?"
+      ],
+      "answer": 2,
+      "explanation": "Té...?는 '가지고 있나요?'를 의미하며, 가게에서 물건의 유무를 물을 때 사용합니다.",
+      "points": 5
+    },
+    {
+      "id": "t04-cat-ex11",
+      "type": "fill-blank",
+      "prompt": "_____ costa això?",
+      "answer": "Quant",
+      "alternatives": [
+        "quant"
+      ],
+      "context": "'이거 얼마예요?'를 완성하세요.",
+      "points": 8
+    },
+    {
+      "id": "t04-cat-ex12",
+      "type": "fill-blank",
+      "prompt": "Puc _____-me això?",
+      "answer": "emprovar",
+      "alternatives": [],
+      "context": "'이거 입어봐도 되나요?'를 완성하세요.",
+      "points": 8
+    }
+  ]
+}

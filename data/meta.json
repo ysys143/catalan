@@ -1,0 +1,40 @@
+{
+  "version": "1.0",
+  "title": "바르셀로나 여행 언어 교재",
+  "categories": [
+    {
+      "id": "grammar",
+      "title": "문법 기초",
+      "icon": "book",
+      "lessons": [
+        {"id": "basics-catalan", "title": "카탈루냐어 기초", "subtitle": "Fonaments del Catala", "language": "catalan", "contentPath": "lessons/grammar/01-basics-catalan.md", "exercisePath": "exercises/grammar/01-basics-catalan.json", "order": 1},
+        {"id": "basics-spanish", "title": "스페인어 기초", "subtitle": "Fundamentos del Espanol", "language": "spanish", "contentPath": "lessons/grammar/01-basics-spanish.md", "exercisePath": "exercises/grammar/01-basics-spanish.json", "order": 2},
+        {"id": "verbs-catalan", "title": "카탈루냐어 동사", "subtitle": "Verbs en Catala", "language": "catalan", "contentPath": "lessons/grammar/02-verbs-catalan.md", "exercisePath": "exercises/grammar/02-verbs-catalan.json", "order": 3},
+        {"id": "verbs-spanish", "title": "스페인어 동사", "subtitle": "Verbos en Espanol", "language": "spanish", "contentPath": "lessons/grammar/02-verbs-spanish.md", "exercisePath": "exercises/grammar/02-verbs-spanish.json", "order": 4},
+        {"id": "sentences-catalan", "title": "카탈루냐어 문장 구조", "subtitle": "Estructura de Frases", "language": "catalan", "contentPath": "lessons/grammar/03-sentences-catalan.md", "exercisePath": "exercises/grammar/03-sentences-catalan.json", "order": 5},
+        {"id": "sentences-spanish", "title": "스페인어 문장 구조", "subtitle": "Estructura de Oraciones", "language": "spanish", "contentPath": "lessons/grammar/03-sentences-spanish.md", "exercisePath": "exercises/grammar/03-sentences-spanish.json", "order": 6}
+      ]
+    },
+    {
+      "id": "travel",
+      "title": "여행 회화",
+      "icon": "plane",
+      "lessons": [
+        {"id": "airport-catalan", "title": "공항", "subtitle": "Aeroport", "language": "catalan", "contentPath": "lessons/travel/01-airport-catalan.md", "exercisePath": "exercises/travel/01-airport-catalan.json", "order": 1},
+        {"id": "airport-spanish", "title": "공항", "subtitle": "Aeropuerto", "language": "spanish", "contentPath": "lessons/travel/01-airport-spanish.md", "exercisePath": "exercises/travel/01-airport-spanish.json", "order": 2},
+        {"id": "hotel-catalan", "title": "숙소", "subtitle": "Allotjament", "language": "catalan", "contentPath": "lessons/travel/02-hotel-catalan.md", "exercisePath": "exercises/travel/02-hotel-catalan.json", "order": 3},
+        {"id": "hotel-spanish", "title": "숙소", "subtitle": "Alojamiento", "language": "spanish", "contentPath": "lessons/travel/02-hotel-spanish.md", "exercisePath": "exercises/travel/02-hotel-spanish.json", "order": 4},
+        {"id": "restaurant-catalan", "title": "식당", "subtitle": "Restaurant", "language": "catalan", "contentPath": "lessons/travel/03-restaurant-catalan.md", "exercisePath": "exercises/travel/03-restaurant-catalan.json", "order": 5},
+        {"id": "restaurant-spanish", "title": "식당", "subtitle": "Restaurante", "language": "spanish", "contentPath": "lessons/travel/03-restaurant-spanish.md", "exercisePath": "exercises/travel/03-restaurant-spanish.json", "order": 6},
+        {"id": "shopping-catalan", "title": "쇼핑", "subtitle": "Compres", "language": "catalan", "contentPath": "lessons/travel/04-shopping-catalan.md", "exercisePath": "exercises/travel/04-shopping-catalan.json", "order": 7},
+        {"id": "shopping-spanish", "title": "쇼핑", "subtitle": "Compras", "language": "spanish", "contentPath": "lessons/travel/04-shopping-spanish.md", "exercisePath": "exercises/travel/04-shopping-spanish.json", "order": 8},
+        {"id": "transport-catalan", "title": "교통", "subtitle": "Transport", "language": "catalan", "contentPath": "lessons/travel/05-transport-catalan.md", "exercisePath": "exercises/travel/05-transport-catalan.json", "order": 9},
+        {"id": "transport-spanish", "title": "교통", "subtitle": "Transporte", "language": "spanish", "contentPath": "lessons/travel/05-transport-spanish.md", "exercisePath": "exercises/travel/05-transport-spanish.json", "order": 10},
+        {"id": "sightseeing-catalan", "title": "관광", "subtitle": "Turisme", "language": "catalan", "contentPath": "lessons/travel/06-sightseeing-catalan.md", "exercisePath": "exercises/travel/06-sightseeing-catalan.json", "order": 11},
+        {"id": "sightseeing-spanish", "title": "관광", "subtitle": "Turismo", "language": "spanish", "contentPath": "lessons/travel/06-sightseeing-spanish.md", "exercisePath": "exercises/travel/06-sightseeing-spanish.json", "order": 12},
+        {"id": "emergency-catalan", "title": "긴급상황", "subtitle": "Emergencies", "language": "catalan", "contentPath": "lessons/travel/07-emergency-catalan.md", "exercisePath": "exercises/travel/07-emergency-catalan.json", "order": 13},
+        {"id": "emergency-spanish", "title": "긴급상황", "subtitle": "Emergencias", "language": "spanish", "contentPath": "lessons/travel/07-emergency-spanish.md", "exercisePath": "exercises/travel/07-emergency-spanish.json", "order": 14}
+      ]
+    }
+  ]
+}

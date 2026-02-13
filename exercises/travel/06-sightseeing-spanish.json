@@ -1,0 +1,202 @@
+{
+  "lessonId": "travel-06-sightseeing-spanish",
+  "title": "관광 - El turismo (스페인어)",
+  "totalPoints": 124,
+  "passingScore": 74,
+  "exercises": [
+    {
+      "id": "t06s-01",
+      "type": "translation",
+      "direction": "ko-to-es",
+      "prompt": "입장료가 얼마예요?",
+      "answer": "¿Cuánto cuesta la entrada?",
+      "alternatives": [
+        "¿Cuánto cuesta la entrada?",
+        "Cuánto cuesta la entrada?",
+        "Cuanto cuesta la entrada?",
+        "¿Cuánto cuesta la entrada"
+      ],
+      "hint": "'얼마' = cuánto cuesta, '입장권' = entrada",
+      "points": 10
+    },
+    {
+      "id": "t06s-02",
+      "type": "translation",
+      "direction": "ko-to-es",
+      "prompt": "사진 찍어도 되나요?",
+      "answer": "¿Puedo hacer fotos?",
+      "alternatives": [
+        "¿Puedo hacer fotos?",
+        "Puedo hacer fotos?",
+        "¿Puedo hacer fotos",
+        "¿Puedo sacar fotos?"
+      ],
+      "hint": "'할 수 있다' = puedo, '찍다/만들다' = hacer, '사진' = fotos",
+      "points": 10
+    },
+    {
+      "id": "t06s-03",
+      "type": "translation",
+      "direction": "ko-to-es",
+      "prompt": "몇 시에 열어요?",
+      "answer": "¿A qué hora abren?",
+      "alternatives": [
+        "¿A qué hora abren?",
+        "A qué hora abren?",
+        "¿A qué hora abren",
+        "A que hora abren?"
+      ],
+      "hint": "'몇 시에' = a qué hora, '열다' = abrir (3인칭 복수: abren)",
+      "points": 10
+    },
+    {
+      "id": "t06s-04",
+      "type": "translation",
+      "direction": "ko-to-es",
+      "prompt": "한국어 가이드가 있나요?",
+      "answer": "¿Tienen guía en coreano?",
+      "alternatives": [
+        "¿Tienen guía en coreano?",
+        "Tienen guía en coreano?",
+        "¿Tienen guía en coreano",
+        "¿Tienen una guía en coreano?"
+      ],
+      "hint": "'가지고 있다(복수)' = tienen, '가이드' = guía, '한국어' = coreano",
+      "points": 10
+    },
+    {
+      "id": "t06s-05",
+      "type": "translation",
+      "direction": "ko-to-es",
+      "prompt": "여기서 사진 좀 찍어주시겠어요?",
+      "answer": "¿Puede hacerme una foto, por favor?",
+      "alternatives": [
+        "¿Puede hacerme una foto, por favor?",
+        "Puede hacerme una foto, por favor?",
+        "¿Puede hacerme una foto por favor?",
+        "¿Me puede hacer una foto, por favor?"
+      ],
+      "hint": "'할 수 있다(경어)' = puede, '나에게' = me, '사진' = foto",
+      "points": 10
+    },
+    {
+      "id": "t06s-06",
+      "type": "translation",
+      "direction": "ko-to-es",
+      "prompt": "정말 아름다워요",
+      "answer": "¡Es muy bonito!",
+      "alternatives": [
+        "¡Es muy bonito!",
+        "Es muy bonito!",
+        "Es muy bonito",
+        "¡Es muy bonita!",
+        "Es muy bonita!"
+      ],
+      "hint": "'이다' = es, '매우' = muy, '아름다운' = bonito/bonita",
+      "points": 10
+    },
+    {
+      "id": "t06s-07",
+      "type": "translation",
+      "direction": "ko-to-es",
+      "prompt": "몇 시에 닫아요?",
+      "answer": "¿A qué hora cierran?",
+      "alternatives": [
+        "¿A qué hora cierran?",
+        "A qué hora cierran?",
+        "¿A qué hora cierran",
+        "A que hora cierran?"
+      ],
+      "hint": "'몇 시에' = a qué hora, '닫다' = cerrar (3인칭 복수: cierran)",
+      "points": 10
+    },
+    {
+      "id": "t06s-08",
+      "type": "multiple-choice",
+      "prompt": "'museo'의 뜻은 무엇인가요?",
+      "options": ["교회", "박물관", "공원", "해변"],
+      "answer": 1,
+      "explanation": "museo(무세오)는 '박물관'을 뜻합니다. 교회는 iglesia, 공원은 parque, 해변은 playa입니다.",
+      "points": 5
+    },
+    {
+      "id": "t06s-09",
+      "type": "multiple-choice",
+      "prompt": "'cerrado'의 뜻은 무엇인가요?",
+      "options": ["열림", "닫힘", "무료", "유료"],
+      "answer": 1,
+      "explanation": "cerrado(세라도)는 '닫힘'을 뜻합니다. '열림'은 abierto입니다.",
+      "points": 5
+    },
+    {
+      "id": "t06s-10",
+      "type": "multiple-choice",
+      "prompt": "'¿Puedo hacer fotos?'의 뜻은 무엇인가요?",
+      "options": [
+        "사진을 사고 싶어요",
+        "사진 찍어도 되나요?",
+        "사진을 찍어주세요",
+        "사진이 어디 있나요?"
+      ],
+      "answer": 1,
+      "explanation": "'Puedo'는 '할 수 있다/해도 되다', 'hacer fotos'는 '사진을 찍다'라는 뜻입니다.",
+      "points": 5
+    },
+    {
+      "id": "t06s-11",
+      "type": "fill-blank",
+      "prompt": "¿A qué hora ___? (몇 시에 열어요?)",
+      "answer": "abren",
+      "alternatives": ["abren"],
+      "explanation": "abren은 동사 abrir(열다)의 3인칭 복수 현재형으로, '(그들이) 열다'를 뜻합니다.",
+      "points": 8
+    },
+    {
+      "id": "t06s-12",
+      "type": "fill-blank",
+      "prompt": "¿___ hacer fotos? (사진 찍어도 되나요?)",
+      "answer": "Puedo",
+      "alternatives": ["Puedo", "puedo"],
+      "explanation": "Puedo는 동사 poder(할 수 있다)의 1인칭 단수 현재형으로, '나는 할 수 있다'를 뜻합니다.",
+      "points": 8
+    },
+    {
+      "id": "t06s-13",
+      "type": "translation",
+      "direction": "ko-to-es",
+      "prompt": "오디오 가이드 있나요?",
+      "answer": "¿Tienen audioguía?",
+      "alternatives": [
+        "¿Tienen audioguía?",
+        "Tienen audioguía?",
+        "¿Tienen audioguía",
+        "¿Tienen una audioguía?"
+      ],
+      "hint": "'가지고 있다(복수)' = tienen, '오디오 가이드' = audioguía",
+      "points": 10
+    },
+    {
+      "id": "t06s-14",
+      "type": "multiple-choice",
+      "prompt": "'¿Cuánto cuesta la entrada?'의 뜻은 무엇인가요?",
+      "options": [
+        "입장권은 어디서 사나요?",
+        "입장료가 얼마예요?",
+        "입장 시간이 언제예요?",
+        "입장권이 있나요?"
+      ],
+      "answer": 1,
+      "explanation": "cuánto cuesta = 얼마예요, la entrada = 입장권. '입장료가 얼마예요?'가 정답입니다.",
+      "points": 5
+    },
+    {
+      "id": "t06s-15",
+      "type": "fill-blank",
+      "prompt": "La iglesia es muy ___! (교회가 정말 아름다워요!)",
+      "answer": "bonita",
+      "alternatives": ["bonita"],
+      "explanation": "iglesia는 여성 명사이므로 형용사도 여성형 bonita를 사용합니다.",
+      "points": 8
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "lessonId": "travel-06-sightseeing-catalan",
+  "title": "관광 - El turisme (카탈루냐어)",
+  "totalPoints": 124,
+  "passingScore": 74,
+  "exercises": [
+    {
+      "id": "t06c-01",
+      "type": "translation",
+      "direction": "ko-to-cat",
+      "prompt": "입장료가 얼마예요?",
+      "answer": "Quant costa l'entrada?",
+      "alternatives": [
+        "Quant costa l'entrada?",
+        "Quant costa l'entrada",
+        "Quant costa la entrada?"
+      ],
+      "hint": "'얼마' = quant costa, '입장권' = entrada",
+      "points": 10
+    },
+    {
+      "id": "t06c-02",
+      "type": "translation",
+      "direction": "ko-to-cat",
+      "prompt": "사진 찍어도 되나요?",
+      "answer": "Puc fer fotos?",
+      "alternatives": [
+        "Puc fer fotos?",
+        "Puc fer fotos",
+        "Puc fer les fotos?"
+      ],
+      "hint": "'할 수 있다' = puc, '찍다/만들다' = fer, '사진' = fotos",
+      "points": 10
+    },
+    {
+      "id": "t06c-03",
+      "type": "translation",
+      "direction": "ko-to-cat",
+      "prompt": "몇 시에 열어요?",
+      "answer": "A quina hora obren?",
+      "alternatives": [
+        "A quina hora obren?",
+        "A quina hora obren"
+      ],
+      "hint": "'몇 시에' = a quina hora, '열다' = obrir (3인칭 복수: obren)",
+      "points": 10
+    },
+    {
+      "id": "t06c-04",
+      "type": "translation",
+      "direction": "ko-to-cat",
+      "prompt": "한국어 가이드가 있나요?",
+      "answer": "Tenen guia en coreà?",
+      "alternatives": [
+        "Tenen guia en coreà?",
+        "Tenen guia en coreà",
+        "Tenen una guia en coreà?"
+      ],
+      "hint": "'가지고 있다(복수)' = tenen, '가이드' = guia, '한국어' = coreà",
+      "points": 10
+    },
+    {
+      "id": "t06c-05",
+      "type": "translation",
+      "direction": "ko-to-cat",
+      "prompt": "여기서 사진 좀 찍어주시겠어요?",
+      "answer": "Pot fer-me una foto, si us plau?",
+      "alternatives": [
+        "Pot fer-me una foto, si us plau?",
+        "Pot fer-me una foto si us plau?",
+        "Pot fer-me una foto, si us plau",
+        "Em pot fer una foto, si us plau?"
+      ],
+      "hint": "'할 수 있다(경어)' = pot, '나에게' = -me, '사진' = foto",
+      "points": 10
+    },
+    {
+      "id": "t06c-06",
+      "type": "translation",
+      "direction": "ko-to-cat",
+      "prompt": "정말 아름다워요",
+      "answer": "És molt bonic!",
+      "alternatives": [
+        "És molt bonic!",
+        "És molt bonic",
+        "Es molt bonic!",
+        "És molt bonica!",
+        "És molt bonica"
+      ],
+      "hint": "'이다' = és, '매우' = molt, '아름다운' = bonic/bonica",
+      "points": 10
+    },
+    {
+      "id": "t06c-07",
+      "type": "translation",
+      "direction": "ko-to-cat",
+      "prompt": "몇 시에 닫아요?",
+      "answer": "A quina hora tanquen?",
+      "alternatives": [
+        "A quina hora tanquen?",
+        "A quina hora tanquen"
+      ],
+      "hint": "'몇 시에' = a quina hora, '닫다' = tancar (3인칭 복수: tanquen)",
+      "points": 10
+    },
+    {
+      "id": "t06c-08",
+      "type": "multiple-choice",
+      "prompt": "'museu'의 뜻은 무엇인가요?",
+      "options": ["교회", "박물관", "공원", "해변"],
+      "answer": 1,
+      "explanation": "museu(무제우)는 '박물관'을 뜻합니다. 교회는 església, 공원은 parc, 해변은 platja입니다.",
+      "points": 5
+    },
+    {
+      "id": "t06c-09",
+      "type": "multiple-choice",
+      "prompt": "'tancat'의 뜻은 무엇인가요?",
+      "options": ["열림", "닫힘", "무료", "유료"],
+      "answer": 1,
+      "explanation": "tancat(딴까뜨)는 '닫힘'을 뜻합니다. '열림'은 obert입니다.",
+      "points": 5
+    },
+    {
+      "id": "t06c-10",
+      "type": "multiple-choice",
+      "prompt": "'Puc fer fotos?'의 뜻은 무엇인가요?",
+      "options": [
+        "사진을 사고 싶어요",
+        "사진 찍어도 되나요?",
+        "사진을 찍어주세요",
+        "사진이 어디 있나요?"
+      ],
+      "answer": 1,
+      "explanation": "'Puc'은 '할 수 있다/해도 되다', 'fer fotos'는 '사진을 찍다'라는 뜻입니다.",
+      "points": 5
+    },
+    {
+      "id": "t06c-11",
+      "type": "fill-blank",
+      "prompt": "A quina hora ___? (몇 시에 열어요?)",
+      "answer": "obren",
+      "alternatives": ["obren"],
+      "explanation": "obren은 동사 obrir(열다)의 3인칭 복수 현재형으로, '(그들이) 열다'를 뜻합니다.",
+      "points": 8
+    },
+    {
+      "id": "t06c-12",
+      "type": "fill-blank",
+      "prompt": "___ fer fotos? (사진 찍어도 되나요?)",
+      "answer": "Puc",
+      "alternatives": ["Puc", "puc"],
+      "explanation": "Puc은 동사 poder(할 수 있다)의 1인칭 단수 현재형으로, '나는 할 수 있다'를 뜻합니다.",
+      "points": 8
+    },
+    {
+      "id": "t06c-13",
+      "type": "translation",
+      "direction": "ko-to-cat",
+      "prompt": "오디오 가이드 있나요?",
+      "answer": "Tenen audioguia?",
+      "alternatives": [
+        "Tenen audioguia?",
+        "Tenen audioguia",
+        "Tenen una audioguia?"
+      ],
+      "hint": "'가지고 있다(복수)' = tenen, '오디오 가이드' = audioguia",
+      "points": 10
+    },
+    {
+      "id": "t06c-14",
+      "type": "multiple-choice",
+      "prompt": "바르셀로나에서 사그라다 파밀리아를 방문하려면 무엇이 필요한가요?",
+      "options": [
+        "현장 구매만 가능",
+        "온라인 사전 예약",
+        "무료 입장",
+        "카탈루냐어 시험 합격"
+      ],
+      "answer": 1,
+      "explanation": "사그라다 파밀리아는 매우 인기가 많아 온라인 사전 예약(reservar per internet)이 필수입니다.",
+      "points": 5
+    },
+    {
+      "id": "t06c-15",
+      "type": "fill-blank",
+      "prompt": "L'església és molt ___! (교회가 정말 아름다워요!)",
+      "answer": "bonica",
+      "alternatives": ["bonica"],
+      "explanation": "església는 여성 명사이므로 형용사도 여성형 bonica를 사용합니다.",
+      "points": 8
+    }
+  ]
+}

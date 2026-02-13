@@ -1,0 +1,187 @@
+{
+  "lessonId": "travel-05-transport-catalan",
+  "title": "교통 - El transport (카탈루냐어)",
+  "totalPoints": 124,
+  "passingScore": 74,
+  "exercises": [
+    {
+      "id": "t05c-01",
+      "type": "translation",
+      "direction": "ko-to-cat",
+      "prompt": "...까지 어떻게 가나요?",
+      "answer": "Com puc arribar a...?",
+      "alternatives": [
+        "Com puc arribar a...?",
+        "Com puc arribar a...",
+        "Com puc arribar a ...?"
+      ],
+      "hint": "'어떻게' = Com, '할 수 있다' = puc, '도착하다' = arribar",
+      "points": 10
+    },
+    {
+      "id": "t05c-02",
+      "type": "translation",
+      "direction": "ko-to-cat",
+      "prompt": "표 한 장 주세요",
+      "answer": "Un bitllet, si us plau",
+      "alternatives": [
+        "Un bitllet, si us plau",
+        "Un bitllet si us plau",
+        "Un bitllet, si us plau."
+      ],
+      "hint": "'표' = bitllet, '주세요' = si us plau",
+      "points": 10
+    },
+    {
+      "id": "t05c-03",
+      "type": "translation",
+      "direction": "ko-to-cat",
+      "prompt": "이 버스가 바르셀로네타에 가나요?",
+      "answer": "Aquest autobús va a la Barceloneta?",
+      "alternatives": [
+        "Aquest autobús va a la Barceloneta?",
+        "Aquest autobús va a la Barceloneta",
+        "Aquest autobús va a Barceloneta?"
+      ],
+      "hint": "'이' = aquest, '버스' = autobús, '가다' = va (3인칭)",
+      "points": 10
+    },
+    {
+      "id": "t05c-04",
+      "type": "translation",
+      "direction": "ko-to-cat",
+      "prompt": "어디서 내려야 하나요?",
+      "answer": "On he de baixar?",
+      "alternatives": [
+        "On he de baixar?",
+        "On he de baixar"
+      ],
+      "hint": "'어디서' = on, '해야 한다' = he de, '내리다' = baixar",
+      "points": 10
+    },
+    {
+      "id": "t05c-05",
+      "type": "translation",
+      "direction": "ko-to-cat",
+      "prompt": "다음 역은 어디인가요?",
+      "answer": "Quina és la propera parada?",
+      "alternatives": [
+        "Quina és la propera parada?",
+        "Quina és la propera parada",
+        "Quina es la propera parada?"
+      ],
+      "hint": "'어느' = quina, '다음의' = propera, '역/정류장' = parada",
+      "points": 10
+    },
+    {
+      "id": "t05c-06",
+      "type": "multiple-choice",
+      "prompt": "'지하철'을 카탈루냐어로 무엇이라 하나요?",
+      "options": ["autobús", "metro", "tren", "tramvia"],
+      "answer": 1,
+      "explanation": "metro(메뜨로)는 지하철을 뜻합니다. autobús는 버스, tren은 기차, tramvia는 트램입니다.",
+      "points": 5
+    },
+    {
+      "id": "t05c-07",
+      "type": "multiple-choice",
+      "prompt": "'내리다'를 카탈루냐어로 무엇이라 하나요?",
+      "options": ["pujar", "anar", "baixar", "arribar"],
+      "answer": 2,
+      "explanation": "baixar(바샤르)는 '내리다'를 뜻합니다. pujar는 '타다', anar는 '가다', arribar는 '도착하다'입니다.",
+      "points": 5
+    },
+    {
+      "id": "t05c-08",
+      "type": "multiple-choice",
+      "prompt": "'Com puc arribar a la platja?'의 뜻은 무엇인가요?",
+      "options": [
+        "해변은 어디에 있나요?",
+        "해변까지 어떻게 가나요?",
+        "해변까지 얼마나 걸리나요?",
+        "해변에 버스가 가나요?"
+      ],
+      "answer": 1,
+      "explanation": "'Com puc arribar a...'는 '...까지 어떻게 가나요?'라는 뜻입니다. com = 어떻게, puc = 할 수 있다, arribar = 도착하다.",
+      "points": 5
+    },
+    {
+      "id": "t05c-09",
+      "type": "fill-blank",
+      "prompt": "On ___ de baixar? (어디서 내려야 하나요?)",
+      "answer": "he",
+      "alternatives": ["he"],
+      "explanation": "'he de + 동사원형'은 '~해야 하다'를 뜻하며, 1인칭 형태는 'he'입니다.",
+      "points": 8
+    },
+    {
+      "id": "t05c-10",
+      "type": "fill-blank",
+      "prompt": "Com puc ___ a la Sagrada Família? (사그라다 파밀리아까지 어떻게 가나요?)",
+      "answer": "arribar",
+      "alternatives": ["arribar"],
+      "explanation": "arribar는 '도착하다/가다'를 뜻하며, 'Com puc arribar a...'는 '...까지 어떻게 가나요?'입니다.",
+      "points": 8
+    },
+    {
+      "id": "t05c-11",
+      "type": "translation",
+      "direction": "ko-to-cat",
+      "prompt": "여기서 멀어요?",
+      "answer": "És lluny d'aquí?",
+      "alternatives": [
+        "És lluny d'aquí?",
+        "Es lluny d'aquí?",
+        "És lluny d'aquí"
+      ],
+      "hint": "'멀다' = lluny, '여기서' = d'aquí",
+      "points": 10
+    },
+    {
+      "id": "t05c-12",
+      "type": "translation",
+      "direction": "ko-to-cat",
+      "prompt": "마지막 지하철은 몇 시인가요?",
+      "answer": "A quina hora és l'últim metro?",
+      "alternatives": [
+        "A quina hora és l'últim metro?",
+        "A quina hora és l'últim metro",
+        "A quina hora es l'últim metro?"
+      ],
+      "hint": "'몇 시에' = a quina hora, '마지막' = últim",
+      "points": 10
+    },
+    {
+      "id": "t05c-13",
+      "type": "translation",
+      "direction": "ko-to-cat",
+      "prompt": "지하철 노선도 있나요?",
+      "answer": "Té un mapa del metro?",
+      "alternatives": [
+        "Té un mapa del metro?",
+        "Té un mapa del metro",
+        "Te un mapa del metro?"
+      ],
+      "hint": "'가지고 있다' = té (경어), '지도' = mapa, '지하철' = metro",
+      "points": 10
+    },
+    {
+      "id": "t05c-14",
+      "type": "multiple-choice",
+      "prompt": "바르셀로나에서 10회 충전식 교통카드의 이름은 무엇인가요?",
+      "options": ["T-Dia", "T-Casual", "T-Mes", "T-Jove"],
+      "answer": 1,
+      "explanation": "T-Casual은 1존 10회 승차 가능한 교통카드로, 바르셀로나 시내 이동에 가장 많이 사용됩니다.",
+      "points": 5
+    },
+    {
+      "id": "t05c-15",
+      "type": "fill-blank",
+      "prompt": "Aquest autobús ___ a la Barceloneta? (이 버스가 바르셀로네타에 가나요?)",
+      "answer": "va",
+      "alternatives": ["va"],
+      "explanation": "'va'는 동사 anar(가다)의 3인칭 단수 현재형으로, '가다/간다'를 뜻합니다.",
+      "points": 8
+    }
+  ]
+}

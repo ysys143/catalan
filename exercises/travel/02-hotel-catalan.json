@@ -1,0 +1,157 @@
+{
+  "lessonId": "travel-02-hotel-catalan",
+  "title": "호텔에서 - 카탈루냐어 연습",
+  "totalPoints": 101,
+  "passingScore": 61,
+  "exercises": [
+    {
+      "id": "t02-cat-ex01",
+      "type": "translation",
+      "prompt": "예약했습니다",
+      "answer": "Tinc una reserva",
+      "alternatives": [
+        "Tinc una reserva.",
+        "Tinc una reserva feta"
+      ],
+      "hint": "Tinc = 저는 ~가 있습니다",
+      "points": 10
+    },
+    {
+      "id": "t02-cat-ex02",
+      "type": "translation",
+      "prompt": "체크인하고 싶습니다",
+      "answer": "Voldria fer el registre d'entrada",
+      "alternatives": [
+        "Voldria fer el registre d'entrada.",
+        "Vull fer el registre d'entrada"
+      ],
+      "hint": "Voldria = ~하고 싶습니다 (정중)",
+      "points": 10
+    },
+    {
+      "id": "t02-cat-ex03",
+      "type": "translation",
+      "prompt": "체크아웃은 몇 시인가요?",
+      "answer": "A quina hora és el registre de sortida?",
+      "alternatives": [
+        "A quina hora és el registre de sortida",
+        "A quina hora es el registre de sortida?"
+      ],
+      "hint": "A quina hora = 몇 시에",
+      "points": 10
+    },
+    {
+      "id": "t02-cat-ex04",
+      "type": "translation",
+      "prompt": "방에 문제가 있어요",
+      "answer": "Hi ha un problema amb l'habitació",
+      "alternatives": [
+        "Hi ha un problema amb l'habitació.",
+        "Hi ha un problema a l'habitació"
+      ],
+      "hint": "Hi ha = ~가 있다",
+      "points": 10
+    },
+    {
+      "id": "t02-cat-ex05",
+      "type": "translation",
+      "prompt": "와이파이 비밀번호가 뭔가요?",
+      "answer": "Quina és la contrasenya del wifi?",
+      "alternatives": [
+        "Quina és la contrasenya del wifi",
+        "Quina es la contrasenya del wifi?"
+      ],
+      "hint": "Quina és...? = ~가 뭔가요? (여성형)",
+      "points": 10
+    },
+    {
+      "id": "t02-cat-ex06",
+      "type": "translation",
+      "prompt": "하루에 얼마인가요?",
+      "answer": "Quant costa per nit?",
+      "alternatives": [
+        "Quant costa per nit",
+        "Quant val per nit?"
+      ],
+      "hint": "Quant costa = 얼마인가요, nit = 밤/1박",
+      "points": 10
+    },
+    {
+      "id": "t02-cat-ex07",
+      "type": "translation",
+      "prompt": "조식이 포함되어 있나요?",
+      "answer": "L'esmorzar està inclòs?",
+      "alternatives": [
+        "L'esmorzar està inclòs",
+        "L'esmorzar esta inclos?"
+      ],
+      "hint": "inclòs = 포함된",
+      "points": 10
+    },
+    {
+      "id": "t02-cat-ex08",
+      "type": "multiple-choice",
+      "prompt": "'Voldria fer el registre d'entrada'의 올바른 뜻은?",
+      "options": [
+        "체크아웃하고 싶습니다",
+        "예약을 취소하고 싶습니다",
+        "체크인하고 싶습니다",
+        "방을 바꾸고 싶습니다"
+      ],
+      "answer": 2,
+      "explanation": "registre d'entrada는 '체크인'을 의미합니다. 체크아웃은 'registre de sortida'입니다.",
+      "points": 5
+    },
+    {
+      "id": "t02-cat-ex09",
+      "type": "multiple-choice",
+      "prompt": "'방'을 카탈루냐어로 올바르게 표현한 것은?",
+      "options": [
+        "habitación",
+        "habitació",
+        "cambra",
+        "quarto"
+      ],
+      "answer": 1,
+      "explanation": "카탈루냐어로 호텔 방은 'habitació'입니다. 'habitación'은 스페인어 형태입니다.",
+      "points": 5
+    },
+    {
+      "id": "t02-cat-ex10",
+      "type": "multiple-choice",
+      "prompt": "정중하게 요청할 때 사용하는 카탈루냐어 표현은?",
+      "options": [
+        "Vull (원합니다)",
+        "Voldria (원하겠습니다)",
+        "Necessito (필요합니다)",
+        "Demano (요구합니다)"
+      ],
+      "answer": 1,
+      "explanation": "Voldria는 voler의 조건법으로, 가장 정중한 요청 표현입니다.",
+      "points": 5
+    },
+    {
+      "id": "t02-cat-ex11",
+      "type": "fill-blank",
+      "prompt": "_____ una reserva a nom de Kim.",
+      "answer": "Tinc",
+      "alternatives": [
+        "tinc"
+      ],
+      "context": "'김 이름으로 예약이 있습니다'를 완성하세요.",
+      "points": 8
+    },
+    {
+      "id": "t02-cat-ex12",
+      "type": "fill-blank",
+      "prompt": "Hi ha un problema amb _____.",
+      "answer": "l'habitació",
+      "alternatives": [
+        "la habitació",
+        "l'habitacio"
+      ],
+      "context": "'방에 문제가 있어요'를 완성하세요.",
+      "points": 8
+    }
+  ]
+}

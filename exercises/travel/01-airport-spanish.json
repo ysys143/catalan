@@ -1,0 +1,160 @@
+{
+  "lessonId": "travel-01-airport-spanish",
+  "title": "공항에서 - 스페인어 연습",
+  "totalPoints": 101,
+  "passingScore": 61,
+  "exercises": [
+    {
+      "id": "t01-spa-ex01",
+      "type": "translation",
+      "prompt": "탑승 수속은 어디서 하나요?",
+      "answer": "¿Dónde está el mostrador de facturación?",
+      "alternatives": [
+        "Dónde está el mostrador de facturación?",
+        "Donde esta el mostrador de facturacion?",
+        "¿Dónde está el mostrador de facturación?"
+      ],
+      "hint": "¿Dónde está...? = ~는 어디인가요?",
+      "points": 10
+    },
+    {
+      "id": "t01-spa-ex02",
+      "type": "translation",
+      "prompt": "제 짐을 찾을 수 없어요",
+      "answer": "No puedo encontrar mi equipaje",
+      "alternatives": [
+        "No puedo encontrar mi equipaje.",
+        "No encuentro mi equipaje"
+      ],
+      "hint": "No puedo + 동사원형 = ~할 수 없어요",
+      "points": 10
+    },
+    {
+      "id": "t01-spa-ex03",
+      "type": "translation",
+      "prompt": "출구는 어디인가요?",
+      "answer": "¿Dónde está la salida?",
+      "alternatives": [
+        "Dónde está la salida?",
+        "Donde esta la salida?"
+      ],
+      "hint": "¿Dónde está + la/el + 명사?",
+      "points": 10
+    },
+    {
+      "id": "t01-spa-ex04",
+      "type": "translation",
+      "prompt": "택시 승강장은 어디인가요?",
+      "answer": "¿Dónde está la parada de taxis?",
+      "alternatives": [
+        "Dónde está la parada de taxis?",
+        "Donde esta la parada de taxis?"
+      ],
+      "hint": "parada = 정류장/승강장",
+      "points": 10
+    },
+    {
+      "id": "t01-spa-ex05",
+      "type": "translation",
+      "prompt": "시내까지 어떻게 가나요?",
+      "answer": "¿Cómo puedo llegar al centro de la ciudad?",
+      "alternatives": [
+        "Cómo puedo llegar al centro de la ciudad?",
+        "¿Cómo puedo ir al centro de la ciudad?",
+        "Como puedo llegar al centro de la ciudad?"
+      ],
+      "hint": "¿Cómo puedo + 동사원형? = 어떻게 ~할 수 있나요?",
+      "points": 10
+    },
+    {
+      "id": "t01-spa-ex06",
+      "type": "translation",
+      "prompt": "탑승구가 어디인가요?",
+      "answer": "¿Dónde está la puerta de embarque?",
+      "alternatives": [
+        "Dónde está la puerta de embarque?",
+        "Donde esta la puerta de embarque?"
+      ],
+      "hint": "puerta de embarque = 탑승구",
+      "points": 10
+    },
+    {
+      "id": "t01-spa-ex07",
+      "type": "translation",
+      "prompt": "관광입니다. 휴가 중이에요.",
+      "answer": "Turismo. Estoy de vacaciones.",
+      "alternatives": [
+        "Turismo. Estoy de vacaciones",
+        "Soy turista. Estoy de vacaciones."
+      ],
+      "hint": "turismo = 관광, vacaciones = 휴가",
+      "points": 10
+    },
+    {
+      "id": "t01-spa-ex08",
+      "type": "multiple-choice",
+      "prompt": "'여권'을 스페인어로 올바르게 표현한 것은?",
+      "options": [
+        "pasaporte",
+        "passaporte",
+        "passport",
+        "pasaporta"
+      ],
+      "answer": 0,
+      "explanation": "스페인어로 여권은 'pasaporte'입니다 (카탈루냐어 'passaport'와 비교해 보세요).",
+      "points": 5
+    },
+    {
+      "id": "t01-spa-ex09",
+      "type": "multiple-choice",
+      "prompt": "'¿Dónde está la salida?'의 올바른 뜻은?",
+      "options": [
+        "도착은 어디인가요?",
+        "출구는 어디인가요?",
+        "탑승구는 어디인가요?",
+        "입구는 어디인가요?"
+      ],
+      "answer": 1,
+      "explanation": "salida는 '출구/출발'을 의미합니다. 도착은 'llegada'입니다.",
+      "points": 5
+    },
+    {
+      "id": "t01-spa-ex10",
+      "type": "multiple-choice",
+      "prompt": "장소를 물을 때 사용하는 스페인어 의문사는?",
+      "options": [
+        "Cómo",
+        "Qué",
+        "Dónde",
+        "Cuándo"
+      ],
+      "answer": 2,
+      "explanation": "Dónde는 '어디'를 뜻하는 의문사입니다. Cómo는 '어떻게', Qué는 '무엇', Cuándo는 '언제'입니다.",
+      "points": 5
+    },
+    {
+      "id": "t01-spa-ex11",
+      "type": "fill-blank",
+      "prompt": "¿_____ está la parada de taxis?",
+      "answer": "Dónde",
+      "alternatives": [
+        "dónde",
+        "Donde",
+        "donde"
+      ],
+      "context": "'택시 승강장은 어디인가요?'를 완성하세요.",
+      "points": 8
+    },
+    {
+      "id": "t01-spa-ex12",
+      "type": "fill-blank",
+      "prompt": "¿Cómo puedo _____ al centro de la ciudad?",
+      "answer": "llegar",
+      "alternatives": [
+        "ir"
+      ],
+      "context": "'시내까지 어떻게 갈 수 있나요?'를 완성하세요.",
+      "points": 8
+    }
+  ]
+}

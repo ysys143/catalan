@@ -1,0 +1,160 @@
+{
+  "lessonId": "travel-02-hotel-spanish",
+  "title": "호텔에서 - 스페인어 연습",
+  "totalPoints": 101,
+  "passingScore": 61,
+  "exercises": [
+    {
+      "id": "t02-spa-ex01",
+      "type": "translation",
+      "prompt": "예약했습니다",
+      "answer": "Tengo una reserva",
+      "alternatives": [
+        "Tengo una reserva.",
+        "Tengo una reserva hecha"
+      ],
+      "hint": "Tengo = 저는 ~가 있습니다",
+      "points": 10
+    },
+    {
+      "id": "t02-spa-ex02",
+      "type": "translation",
+      "prompt": "체크인하고 싶습니다",
+      "answer": "Querría hacer el check-in",
+      "alternatives": [
+        "Querría hacer el check-in.",
+        "Me gustaría hacer el check-in",
+        "Quiero hacer el check-in"
+      ],
+      "hint": "Querría = ~하고 싶습니다 (정중)",
+      "points": 10
+    },
+    {
+      "id": "t02-spa-ex03",
+      "type": "translation",
+      "prompt": "체크아웃은 몇 시인가요?",
+      "answer": "¿A qué hora es el check-out?",
+      "alternatives": [
+        "A qué hora es el check-out?",
+        "¿A qué hora es el checkout?",
+        "A que hora es el check-out?"
+      ],
+      "hint": "¿A qué hora...? = 몇 시에...?",
+      "points": 10
+    },
+    {
+      "id": "t02-spa-ex04",
+      "type": "translation",
+      "prompt": "방에 문제가 있어요",
+      "answer": "Hay un problema con la habitación",
+      "alternatives": [
+        "Hay un problema con la habitación.",
+        "Hay un problema en la habitación"
+      ],
+      "hint": "Hay = ~가 있다",
+      "points": 10
+    },
+    {
+      "id": "t02-spa-ex05",
+      "type": "translation",
+      "prompt": "와이파이 비밀번호가 뭔가요?",
+      "answer": "¿Cuál es la contraseña del wifi?",
+      "alternatives": [
+        "Cuál es la contraseña del wifi?",
+        "Cual es la contraseña del wifi?"
+      ],
+      "hint": "¿Cuál es...? = ~가 뭔가요?",
+      "points": 10
+    },
+    {
+      "id": "t02-spa-ex06",
+      "type": "translation",
+      "prompt": "하루에 얼마인가요?",
+      "answer": "¿Cuánto cuesta por noche?",
+      "alternatives": [
+        "Cuánto cuesta por noche?",
+        "Cuanto cuesta por noche?",
+        "¿Cuánto vale por noche?"
+      ],
+      "hint": "¿Cuánto cuesta? = 얼마인가요?, noche = 밤/1박",
+      "points": 10
+    },
+    {
+      "id": "t02-spa-ex07",
+      "type": "translation",
+      "prompt": "조식이 포함되어 있나요?",
+      "answer": "¿El desayuno está incluido?",
+      "alternatives": [
+        "El desayuno está incluido?",
+        "¿Está incluido el desayuno?",
+        "El desayuno esta incluido?"
+      ],
+      "hint": "incluido = 포함된",
+      "points": 10
+    },
+    {
+      "id": "t02-spa-ex08",
+      "type": "multiple-choice",
+      "prompt": "'Querría hacer el check-in'의 올바른 뜻은?",
+      "options": [
+        "체크아웃하고 싶습니다",
+        "예약을 취소하고 싶습니다",
+        "체크인하고 싶습니다",
+        "방을 바꾸고 싶습니다"
+      ],
+      "answer": 2,
+      "explanation": "Querría hacer el check-in은 '체크인하고 싶습니다'라는 정중한 표현입니다.",
+      "points": 5
+    },
+    {
+      "id": "t02-spa-ex09",
+      "type": "multiple-choice",
+      "prompt": "'열쇠'를 스페인어로 올바르게 표현한 것은?",
+      "options": [
+        "clau",
+        "llave",
+        "clave",
+        "chave"
+      ],
+      "answer": 1,
+      "explanation": "스페인어로 열쇠는 'llave'입니다. 'clau'는 카탈루냐어입니다.",
+      "points": 5
+    },
+    {
+      "id": "t02-spa-ex10",
+      "type": "multiple-choice",
+      "prompt": "'아침식사'를 스페인어로 올바르게 표현한 것은?",
+      "options": [
+        "esmorzar",
+        "almuerzo",
+        "desayuno",
+        "cena"
+      ],
+      "answer": 2,
+      "explanation": "스페인어로 아침식사는 'desayuno'입니다. 'esmorzar'는 카탈루냐어, 'almuerzo'는 점심, 'cena'는 저녁입니다.",
+      "points": 5
+    },
+    {
+      "id": "t02-spa-ex11",
+      "type": "fill-blank",
+      "prompt": "_____ una reserva a nombre de Kim.",
+      "answer": "Tengo",
+      "alternatives": [
+        "tengo"
+      ],
+      "context": "'김 이름으로 예약이 있습니다'를 완성하세요.",
+      "points": 8
+    },
+    {
+      "id": "t02-spa-ex12",
+      "type": "fill-blank",
+      "prompt": "Hay un problema con la _____.",
+      "answer": "habitación",
+      "alternatives": [
+        "habitacion"
+      ],
+      "context": "'방에 문제가 있어요'를 완성하세요.",
+      "points": 8
+    }
+  ]
+}
